@@ -268,7 +268,7 @@ export function Room443WalkthroughDraft({
       section: "4. Four Numbers",
       title: "Then Why?",
       story: {
-        text: "Pip: \"Then why didn't it arrive?\"\nThe Gatekeeper closes the book.\nGatekeeper: \"Everything here was written right.\"\nGatekeeper: \"What happens past the gate is not in this book.\"\nPip looks down the main line, into the dark.\nSomewhere out there, the answer is — unwritten, in nobody's book.",
+        text: "Pip: \"Then why didn't it arrive?\"\nGatekeeper: \"One thing more, from this desk.\"\nGatekeeper: \"Answers were coming back that night. Partway. Then they stopped.\"\nGatekeeper: \"No refusal ever crossed this desk. A shut room sends one back at once.\"\nPip: \"So the room wasn't shut.\"\nGatekeeper: \"They stopped answering. In the middle.\"\nThe Gatekeeper closes the book.\nGatekeeper: \"Everything here was written right.\"\nGatekeeper: \"What happens past the gate is not in this book.\"\nPip looks down the main line, into the dark.\nSomewhere out there, the answer is — unwritten, in nobody's book.",
         illustration: <SceneGatewayDoor />,
       },
       body: (
@@ -277,6 +277,12 @@ export function Room443WalkthroughDraft({
             The desk check ends with the departure side fully
             cleared — and the cause unfound. That is a result, not a failure: it rules
             out everything the house controls.
+          </p>
+          <p>
+            The desk knows one thing more. That night&rsquo;s answers came back partway
+            and then stopped, and no refusal ever came. A refusal would have meant a
+            shut room, answering at once. Silence in the middle means the far end
+            stopped answering in the middle of the conversation.
           </p>
           <p>
             What remains is past the gate — the stretch no book covers. The only way to

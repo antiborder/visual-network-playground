@@ -234,7 +234,7 @@ export function JunctionByJunctionWalkthroughDraft({
       section: "3. What No One Wrote Down",
       title: "The Last Junction",
       story: {
-        text: "Keeper: \"Your number travels no further with me.\"\nKeeper: \"The building's own stretch is next. That line — to the lights.\"\nFar off, at the end of the line, the Board's building stands.\nPip: \"We made it. All the way — and I saw every stretch.\"\nPip: \"...This time.\"",
+        text: "Keeper: \"Your number travels no further with me.\"\nKeeper: \"The building's own stretch is next. That line — to the lights.\"\nPip: \"The lights...\"\nKeeper: \"The Board's light went out once. That night of yours.\"\nKeeper: \"Partway through the night. It was back by morning.\"\nFar off, at the end of the line, the Board's building stands.\nPip: \"We made it. All the way — and I saw every stretch.\"\nPip: \"...This time.\"",
         illustration: <SceneOceanCrossing />,
       },
       body: (

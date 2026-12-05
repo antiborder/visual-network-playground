@@ -72,7 +72,7 @@ export function SortedByNameWalkthroughDraft({
       section: "Welcome",
       title: "What you learn from this chapter",
       story: {
-        text: "Clerk: \"Off again?\"\nPip: \"Off again. But this time I'm not just seeing them off. I'm going with them.\"\nClerk: \"With them?\"\nPip: \"Last time, I only watched them leave. This time, I watch everything.\"\nClerk: \"Then watch closely. The Junction first.\"\nPip: \"The Junction first.\"",
+        text: "Clerk: \"Off again?\"\nPip: \"Off again. But this time I'm not just seeing them off. I'm going with them.\"\nClerk: \"With them?\"\nPip: \"Last time, I only watched them leave. This time, I watch everything.\"\nClerk: \"That night, no letter ever came back here.\"\nClerk: \"Your station waited. All night.\"\nPip: \"Then I'll watch for the letter, too.\"\nClerk: \"Then watch closely. The Junction first.\"\nPip: \"The Junction first.\"",
         illustration: <ScenePipsPhone />,
       },
       body: (

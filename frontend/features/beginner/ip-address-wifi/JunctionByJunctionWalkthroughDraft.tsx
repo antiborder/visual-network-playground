@@ -160,7 +160,7 @@ export function JunctionByJunctionWalkthroughDraft({
       section: "2. The Outside Road",
       title: "Only the Next Stretch",
       story: {
-        text: "Another junction. Another keeper. The same motion: read the number, look at the chart, point.\nPip: \"How many junctions are there, to the Board?\"\nKeeper: \"I don't know.\"\nPip: \"You don't know the road?\"\nKeeper: \"I know my lines. I know which of them your number travels.\"\nKeeper: \"The rest is other keepers' business.\"",
+        text: "The line runs on — under the streets, under the fields.\nFor one long stretch, it runs under the sea.\nThen it climbs, to another junction. Another keeper. The same motion: read the number, look at the chart, point.\nPip: \"How many junctions are there, to the Board?\"\nKeeper: \"I don't know.\"\nPip: \"You don't know the road?\"\nKeeper: \"I know my lines. I know which of them your number travels.\"\nKeeper: \"The rest is other keepers' business.\"",
         illustration: <SceneNeighborhoodMap />,
       },
       body: (
@@ -176,6 +176,10 @@ export function JunctionByJunctionWalkthroughDraft({
             nobody knows the whole road. The road is not promised, either — another
             packet, another day, may be sent a different way. What Pip is watching is
             this journey, not the journey.
+          </p>
+          <p>
+            The lines themselves run where cables run — underground, and under the sea
+            on the long stretches. The charts say nothing about that. A line is a line.
           </p>
         </div>
       ),

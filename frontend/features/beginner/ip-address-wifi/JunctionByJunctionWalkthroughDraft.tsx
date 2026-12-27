@@ -207,7 +207,7 @@ export function JunctionByJunctionWalkthroughDraft({
       section: "3. What No One Wrote Down",
       title: "The Crowded Junction",
       story: {
-        text: "A junction so big that Pip cannot see its far side. Crates stream in from every line. The keepers work without pause.\nPip: \"If a crate fell here...\"\nKeeper: \"Fell?\"\nPip: \"Last time. Somewhere on this road, my photo—\"\nKeeper: \"Last time is not written here. Nothing is written here.\"\nPip watches the stream of crates go by.\nPip: \"If one fell... no one would know.\"",
+        text: "A junction so big that Pip cannot see its far side. Crates stream in from every line. The keepers work without pause.\nPip: \"If a crate fell here, what happens to it?\"\nKeeper: \"It is gone. That is all.\"\nPip: \"Who notices?\"\nKeeper: \"No one. Nothing is written here — not what passes, not what falls.\"\nPip: \"Last time, my photo never arrived. I thought somewhere on this road—\"\nKeeper: \"This road cannot tell you. It never wrote it down.\"\nPip watches the stream of crates go by.\nPip: \"If one fell... no one would know.\"",
         illustration: <SceneCgnatCity />,
       },
       body: (

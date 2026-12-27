@@ -179,7 +179,7 @@ export function JunctionByJunctionWalkthroughDraft({
           </p>
           <p>
             The lines themselves run where cables run — underground, and under the sea
-            on the long stretches. The charts say nothing about that. A line is a line.
+            on the long stretches. The routing tables say nothing about that. A line is a line.
           </p>
         </div>
       ),

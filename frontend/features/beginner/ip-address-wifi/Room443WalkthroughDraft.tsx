@@ -221,7 +221,7 @@ export function Room443WalkthroughDraft({
       section: "4. Four Numbers",
       title: "Four Numbers, One Name",
       story: {
-        text: "The Gatekeeper reads the line one last time, slowly.\nGatekeeper: \"Your side: 192.168.1.10, room 51234 — your phone's address [local address], your phone's room.\"\nGatekeeper: \"My side: the house's outside number [global IP address], room 60001 — the room I chose, at this desk.\"\nGatekeeper: \"Their side: 203.0.113.50, room 443.\"\nGatekeeper: \"An answer comes back to my room. This line says whose it is.\"\nPip: \"Now this conversation has a name.\"",
+        text: "The Gatekeeper reads the line one last time, slowly.\nGatekeeper: \"Your side: 192.168.1.10, room 51234 — your phone's address [local address], your phone's room.\"\nGatekeeper: \"My side: 198.51.100.23 [global IP address], room 60001 — the room I chose, at this desk.\"\nGatekeeper: \"Their side: 203.0.113.50, room 443.\"\nGatekeeper: \"An answer comes back to my room. This line says whose it is.\"\nPip: \"Now this conversation has a name.\"",
         illustration: <SceneLogbook />,
       },
       body: (
@@ -252,7 +252,7 @@ export function Room443WalkthroughDraft({
             </div>
             <div className="rounded bg-white/70 p-2">
               <p className="text-xs uppercase tracking-wide text-storybook-ink/60">The gate&rsquo;s side — the router</p>
-              <p>Global IP address: the house&rsquo;s outside number</p>
+              <p>Global IP address: 198.51.100.23</p>
               <p>Port: 60001 — chosen by the router</p>
             </div>
             <div className="rounded bg-white/70 p-2">

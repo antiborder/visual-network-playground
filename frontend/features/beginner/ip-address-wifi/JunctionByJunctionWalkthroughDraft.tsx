@@ -114,7 +114,7 @@ export function JunctionByJunctionWalkthroughDraft({
       section: "1. Through the Gate",
       title: "Rewritten, Watched",
       story: {
-        text: "The Gatekeeper takes the first crate's label, and rewrites it — slowly.\nGatekeeper: \"From: the house's outside number [global IP address] — and room [port] 60001.\"\nHe writes the pairing in his big book [NAT table].\nPip: \"The same as last time.\"\nGatekeeper: \"The same. It was always written right.\"\nThe crates roll to the gate — and through it.\nFor the first time, Pip passes through the gate.",
+        text: "The Gatekeeper takes the first crate's label, and rewrites it — slowly.\nGatekeeper: \"From: 198.51.100.23 [global IP address] — and room [port] 60001.\"\nHe writes the pairing in his big book [NAT table].\nPip: \"The same as last time.\"\nGatekeeper: \"The same. It was always written right.\"\nThe crates roll to the gate — and through it.\nFor the first time, Pip passes through the gate.",
         illustration: <SceneGatewayDoor />,
       },
       body: (

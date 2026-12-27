@@ -1,2 +1,4 @@
 allowBuilds:
   unrs-resolver: true
+overrides:
+  vite: 8.2.6

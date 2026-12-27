@@ -115,7 +115,7 @@ export function LeavingTheHouseWalkthroughDraft({
           In short: the photo is split and labelled with the Board&rsquo;s number. At the
           Junction&rsquo;s exit desk, the Gatekeeper stops the crates — their return
           address is a house number, and outside, that means nothing. He rewrites it to
-          the house&rsquo;s one outside number, adds a room number for this conversation,
+          the house&rsquo;s one outside number (198.51.100.23), adds a room number for this conversation,
           and writes the pairing in his book. Then the crates go out.
         </p>
       ),
@@ -220,13 +220,13 @@ export function LeavingTheHouseWalkthroughDraft({
       section: "2. The Address That Means Nothing Outside",
       title: "One Number for the Whole House",
       story: {
-        text: "Pip: \"Then how does anything get an answer?\"\nGatekeeper: \"The house has one number of its own. An outside number [global IP address].\"\nGatekeeper: \"One number, for the whole house. The whole world knows that one.\"\nPip: \"One? For all of us?\"\nGatekeeper: \"Outside numbers are precious. There are not enough for every station in the world.\"\nGatekeeper: \"So the house shares one — and I keep track of who is who.\"",
+        text: "Pip: \"Then how does anything get an answer?\"\nGatekeeper: \"The house has one number of its own. An outside number [global IP address] — 198.51.100.23.\"\nGatekeeper: \"One number, for the whole house. The whole world knows that one.\"\nPip: \"One? For all of us?\"\nGatekeeper: \"Outside numbers are precious. There are not enough for every station in the world.\"\nGatekeeper: \"So the house shares one — and I keep track of who is who.\"",
         illustration: <ScenePrivateGlobal />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            The house&rsquo;s outside number is a global IP address: one of a kind in the
+            The house&rsquo;s outside number, 198.51.100.23, is a global IP address: one of a kind in the
             whole world, and the only address the outside can use for anyone in this
             house.
           </p>
@@ -243,7 +243,7 @@ export function LeavingTheHouseWalkthroughDraft({
       section: "3. The Rewrite",
       title: "Rewritten at the Gate",
       story: {
-        text: "The Gatekeeper takes the first crate's label and rewrites it.\nFrom: the house's outside number [global IP address] — and room [port] 60001.\nPip: \"A different room?\"\nGatekeeper: \"The room on the new label is mine. Chosen here, at this desk.\"\nGatekeeper: \"The house's number alone would not be enough. An answer sent to the house could be for you — or for Dad's PC.\"\nGatekeeper: \"The room says whose it is.\"\nThe destination does not change: 203.0.113.50.\nCrate by crate, he rewrites them all.",
+        text: "The Gatekeeper takes the first crate's label and rewrites it.\nFrom: 198.51.100.23 [global IP address] — and room [port] 60001.\nPip: \"A different room?\"\nGatekeeper: \"The room on the new label is mine. Chosen here, at this desk.\"\nGatekeeper: \"The house's number alone would not be enough. An answer sent to the house could be for you — or for Dad's PC.\"\nGatekeeper: \"The room says whose it is.\"\nThe destination does not change: 203.0.113.50.\nCrate by crate, he rewrites them all.",
         illustration: <SceneRecordBook />,
       },
       body: (
@@ -289,7 +289,7 @@ export function LeavingTheHouseWalkthroughDraft({
       section: "3. The Rewrite",
       title: "How Answers Come Home",
       story: {
-        text: "Pip: \"So when the Board answers...\"\nGatekeeper: \"It answers the label. The house's outside number, room 60001.\"\nGatekeeper: \"The answer comes here, to my desk. I look the room up in my book.\"\nGatekeeper: \"Then I write your address [local address] back on it — 192.168.1.10, room 51234 — and send it down the line to your station.\"\nPip: \"And if there were no book?\"\nGatekeeper: \"Then the answer would stand at the door, with nowhere to go.\"",
+        text: "Pip: \"So when the Board answers...\"\nGatekeeper: \"It answers the label. 198.51.100.23, room 60001.\"\nGatekeeper: \"The answer comes here, to my desk. I look the room up in my book.\"\nGatekeeper: \"Then I write your address [local address] back on it — 192.168.1.10, room 51234 — and send it down the line to your station.\"\nPip: \"And if there were no book?\"\nGatekeeper: \"Then the answer would stand at the door, with nowhere to go.\"",
         illustration: <SceneHandingOff />,
       },
       body: (
@@ -307,7 +307,7 @@ export function LeavingTheHouseWalkthroughDraft({
       section: "4. Out",
       title: "Through the Gate",
       story: {
-        text: "The last label is rewritten. The last line is in the book.\nThe Gatekeeper steps back.\nGatekeeper: \"They can go.\"\nThe crates roll past the desk, out of the station —\n— and onto the great main line, away from the house.\nTo: 203.0.113.50. From: the house's outside number, room 60001.",
+        text: "The last label is rewritten. The last line is in the book.\nThe Gatekeeper steps back.\nGatekeeper: \"They can go.\"\nThe crates roll past the desk, out of the station —\n— and onto the great main line, away from the house.\nTo: 203.0.113.50. From: 198.51.100.23, room 60001.",
         illustration: <SceneOceanCrossing />,
       },
       body: (
@@ -346,7 +346,7 @@ export function LeavingTheHouseWalkthroughDraft({
           <p>What this chapter covered:</p>
           <ul className="list-disc pl-5 space-y-1">
             <li>Inside numbers are private: they mean something only in their own house, and every house reuses the same ones.</li>
-            <li>The house has one outside number — a global address, shared by everyone inside.</li>
+            <li>The house has one outside number, 198.51.100.23 — a global address, shared by everyone inside.</li>
             <li>At the way out, each packet&rsquo;s source address is rewritten: the house&rsquo;s global IP address, plus a port the router chooses — because the house&rsquo;s address alone would not say whose a reply is.</li>
             <li>The NAT table pairs the inside IP address and source port with the outside IP address and port; replies come back by reading the table in reverse.</li>
             <li>Without the book, a reply could reach the house and still never reach Pip.</li>

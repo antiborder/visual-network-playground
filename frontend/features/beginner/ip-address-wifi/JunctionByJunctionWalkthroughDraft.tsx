@@ -247,7 +247,7 @@ export function JunctionByJunctionWalkthroughDraft({
           <p>
             The cause of the first journey is still unknown — but there is a clue now:
             that night, the Board&rsquo;s light went out. Next chapter: the
-            building&rsquo;s own network segment, room 443 — and the posting itself.
+            building&rsquo;s own network segment, port 443 — and the posting itself.
           </p>
         </div>
       ),

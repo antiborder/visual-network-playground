@@ -10,6 +10,7 @@ import { SeeingItAllAtOnceWalkthroughDraft } from "./SeeingItAllAtOnceWalkthroug
 import { Room443WalkthroughDraft } from "./Room443WalkthroughDraft";
 import { SortedByNameWalkthroughDraft } from "./SortedByNameWalkthroughDraft";
 import { JunctionByJunctionWalkthroughDraft } from "./JunctionByJunctionWalkthroughDraft";
+import { OnTheBoardWalkthroughDraft } from "./OnTheBoardWalkthroughDraft";
 
 const CHAPTERS = [
   { id: "meet-the-network", label: "Chapter 1: Meet the Network" },
@@ -21,6 +22,7 @@ const CHAPTERS = [
   { id: "sorted-by-name", label: "Chapter 7: Sorted by Name" },
   { id: "room-443", label: "Chapter 8: Room 443" },
   { id: "junction-by-junction", label: "Chapter 9: Junction by Junction" },
+  { id: "on-the-board", label: "Chapter 10: On the Board" },
 ] as const;
 
 export type DraftChapterId = (typeof CHAPTERS)[number]["id"];
@@ -231,6 +233,14 @@ export function DraftBeginnerPlayground() {
       )}
       {ready && activeChapter === "junction-by-junction" && (
         <JunctionByJunctionWalkthroughDraft
+          key={navNonce}
+          onComplete={() => {}}
+          initialStep={initialStep}
+          onStepChange={handleStepChange}
+        />
+      )}
+      {ready && activeChapter === "on-the-board" && (
+        <OnTheBoardWalkthroughDraft
           key={navNonce}
           onComplete={() => {}}
           initialStep={initialStep}

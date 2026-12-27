@@ -100,11 +100,11 @@ export function JunctionByJunctionWalkthroughDraft({
       body: (
         <p>
           In short: Pip crosses the gate with the crates and rides the outside road. At
-          every junction, a keeper reads the destination number and sends the crates
-          down one line, by a chart of districts and directions. No keeper knows the
-          whole road, and no one writes anything down. The stretch ends at the
-          Board&rsquo;s building — with this time&rsquo;s journey fully watched, and last
-          time&rsquo;s fate still unknown.
+          every junction, the router reads the destination IP address and forwards the
+          crates to the next hop, by a routing table of prefixes and next hops. No
+          router knows the whole path, and no one writes anything down. The stretch ends
+          at the Board&rsquo;s building — with this time&rsquo;s journey fully watched,
+          and one clue about last time: the Board&rsquo;s light went out that night.
         </p>
       ),
       visual: <LanMap devices={houseDevices} conflictIds={new Set()} packet={null} />,
@@ -126,8 +126,8 @@ export function JunctionByJunctionWalkthroughDraft({
           </p>
           <p>
             From this gate onward, the destination IP address and the destination port
-            are never changed again, by anyone. Only the wrapping for each stretch is
-            replaced, junction by junction. And Pip has never been past the gate: every
+            are never changed again, by anyone. Only the frame wrapping for each stretch
+            is replaced, hop by hop. And Pip has never been past the gate: every
             keeper from here on is a stranger.
           </p>
         </div>
@@ -138,20 +138,20 @@ export function JunctionByJunctionWalkthroughDraft({
       section: "2. The Outside Road",
       title: "The First Junction",
       story: {
-        text: "The line runs on, to a junction bigger than the house's — lines leaving in every direction.\nPip: \"Which line is the Board's?\"\nKeeper: \"Read me the number.\"\nPip: \"203.0.113.50.\"\nThe keeper looks at his chart [routing table].\nKeeper: \"203... That whole district goes down the third line.\"\nPip: \"You know the Board, then?\"\nKeeper: \"I know the direction. The place, I have never seen.\"",
+        text: "The line runs on, to a junction bigger than the house's — lines leaving in every direction.\nPip: \"Which line is the Board's?\"\nKeeper: \"Read me the number.\"\nPip: \"203.0.113.50.\"\nThe keeper looks at his chart [routing table].\nKeeper: \"203... That whole district [prefix] goes down the third line.\"\nPip: \"You know the Board, then?\"\nKeeper: \"I know the next junction [next hop]. The place, I have never seen.\"",
         illustration: <SceneBeyondHouse />,
       },
       body: (
         <div className="space-y-3">
           <p>
             A router reads the destination IP address on each packet and decides one
-            thing: the next line. The decision comes from its routing table.
+            thing: the next hop. The decision comes from its routing table.
           </p>
           <p>
-            The table does not list every address in the world. It lists districts —
-            groups of addresses that start the same, a prefix — and the direction each
-            district travels. That is why one chart is enough, and why the keeper can
-            know the direction to a place he has never seen.
+            The table does not list every address in the world. It lists prefixes —
+            groups of addresses that start the same — and the next hop for each prefix.
+            That is why one table is enough, and why a router can know the next hop
+            toward a place it has never seen.
           </p>
         </div>
       ),
@@ -169,11 +169,11 @@ export function JunctionByJunctionWalkthroughDraft({
             This is hop-by-hop forwarding. Each router makes exactly one local decision
             — the next hop — from its own table. No router holds the whole path, and
             the whole path is written down nowhere: it exists only as the sum of these
-            local decisions, made one junction at a time.
+            local decisions, made one hop at a time.
           </p>
           <p>
-            Chapter 6&rsquo;s angle, seen from the outside: every keeper knows a piece;
-            nobody knows the whole road. The road is not promised, either — another
+            Chapter 6&rsquo;s angle, seen from the outside: every router knows a piece;
+            nobody knows the whole path. The path is not promised, either — another
             packet, another day, may be sent a different way. What Pip is watching is
             this journey, not the journey.
           </p>
@@ -194,8 +194,8 @@ export function JunctionByJunctionWalkthroughDraft({
       body: (
         <p>
           On each stretch, delivery is local, exactly as inside the house in Chapter 7:
-          the frame is wrapped for that stretch, addressed to the next junction by its
-          MAC address on that line. At each junction the wrapping is stripped and
+          the frame is wrapped for that stretch, addressed to the next hop by its
+          MAC address on that link. At each router the frame wrapping is stripped and
           replaced. The IP address and the port inside are read at every junction and
           changed at none — that is what makes the IP address the address of the whole
           journey.
@@ -213,9 +213,9 @@ export function JunctionByJunctionWalkthroughDraft({
       body: (
         <div className="space-y-3">
           <p>
-            Outside junctions keep no record of individual packets. There is no book
-            pairing senders with destinations, and no board that learns names — a
-            router&rsquo;s table holds directions, not history.
+            Outside routers keep no record of individual packets. There is no table
+            pairing senders with destinations, and no MAC table learning addresses —
+            a router&rsquo;s table holds next hops, not history.
           </p>
           <p>
             A packet dropped at a crowded junction leaves no trace there. Nobody is
@@ -242,12 +242,12 @@ export function JunctionByJunctionWalkthroughDraft({
           <p>
             The outside road is done: the gate, the junctions, the far edge — all of it
             watched, this time, and nothing lost that Pip could see. The crates pass to
-            the building&rsquo;s own stretch, the last piece of the road.
+            the building&rsquo;s own network segment, the last piece of the road.
           </p>
           <p>
-            What happened on the first journey stays unknown. That is the honest end of
-            the investigation&rsquo;s road. Next chapter: the building&rsquo;s stretch,
-            room 443 — and the posting itself.
+            The cause of the first journey is still unknown — but there is a clue now:
+            that night, the Board&rsquo;s light went out. Next chapter: the
+            building&rsquo;s own network segment, room 443 — and the posting itself.
           </p>
         </div>
       ),
@@ -260,13 +260,13 @@ export function JunctionByJunctionWalkthroughDraft({
         <div className="space-y-3">
           <p>What this chapter covered:</p>
           <ul className="list-disc pl-5 space-y-1">
-            <li>Outside the house, routers forward packets junction by junction, by the destination IP address. Each consults its routing table — districts and directions — and decides only the next stretch.</li>
-            <li>No keeper knows the whole road. The path is the sum of local decisions, and it is written down nowhere.</li>
-            <li>The destination IP address and port never change on the road. Only the local wrapping is stripped and replaced at each junction.</li>
-            <li>Outside junctions keep no record of individual packets. Where the first photo vanished cannot be known — the road never wrote it down.</li>
+            <li>Outside the house, routers forward packets hop by hop, by the destination IP address. Each consults its routing table — prefixes and next hops — and decides only the next hop.</li>
+            <li>No router knows the whole path. The path is the sum of local decisions, and it is written down nowhere.</li>
+            <li>The destination IP address and port never change on the road. Only the frame wrapping is stripped and replaced at each router.</li>
+            <li>Outside routers keep no record of individual packets. Where the first photo vanished cannot be known from the road — it never wrote anything down.</li>
             <li>This time, the crates crossed the outside road watched at every stretch.</li>
           </ul>
-          <p>Next chapter: the building&rsquo;s own stretch — and the posting.</p>
+          <p>Next chapter: the building&rsquo;s own network segment — and the posting.</p>
         </div>
       ),
       visual: <LanMap devices={houseDevices} conflictIds={new Set()} packet={null} />,

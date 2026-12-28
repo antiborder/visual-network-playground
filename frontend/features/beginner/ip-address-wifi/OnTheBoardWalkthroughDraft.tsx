@@ -144,7 +144,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "2. Room 443",
       title: "The Keeper of Room 443",
       story: {
-        text: "The Board's station has rooms along its wall, each with a number.\nAt room [port] 443, the keeper [server program] is waiting.\nKeeper: \"Room 443. I keep the Board.\"\nPip: \"I'm Pip. My crates are for the Board. A photo — a magnificent cheese.\"\nKeeper: \"Then let me have them. One by one, in order.\"",
+        text: "The Board's station has rooms along its wall, each with a number.\nAt room [port] 443, the keeper [server program] is waiting.\nKeeper: \"Welcome to room 443. I keep the Board.\"\nPip: \"I'm Pip. My crates are for the Board. A photo — a magnificent cheese.\"\nKeeper: \"Then let me have them. One by one, in order.\"",
         illustration: <SceneStationMap />,
       },
       body: (

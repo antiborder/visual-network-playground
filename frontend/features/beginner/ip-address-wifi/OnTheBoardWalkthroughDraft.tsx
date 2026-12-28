@@ -195,7 +195,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "2. Room 443",
       title: "The Letter That Never Came",
       story: {
-        text: "Pip: \"And the letter [HTTP response]? That night, no letter came home.\"\nKeeper: \"I write letters only when I'm awake.\"\nKeeper: \"When it's here, the letter says so. When it isn't, the letter says that instead.\"\nPip: \"Says how?\"\nKeeper: \"With a number at its head. 200, when it's here. 404, when it isn't.\"\nPip: \"And if you're dark?\"\nKeeper: \"If the building's front desk [gateway] can't reach me, it writes for me, with its own numbers. 502. 504.\"\nKeeper: \"That night, there was no desk. So no letter at all.\"",
+        text: "Pip: \"And the letter [HTTP response]? That night, no letter came home.\"\nKeeper: \"I write letters only when I'm awake.\"\nKeeper: \"When it's here, the letter says so. When it isn't, the letter says that instead.\"\nPip: \"Says how?\"\nKeeper: \"With a number at its head. 200, when it's here. 404, when it isn't.\"\nPip: \"And if you're dark?\"\nKeeper: \"If the building's front desk [gateway] can't reach me, it writes for me.\"\nPip: \"What does it write?\"\nKeeper: \"502, when what comes back from me makes no sense.\"\nKeeper: \"504, when nothing comes back at all.\"\nKeeper: \"That night, there was no desk. So no letter at all.\"",
         illustration: <SceneCheckpointReply />,
       },
       body: (

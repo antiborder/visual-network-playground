@@ -108,10 +108,15 @@ Where a Step has a picture-book "story" half above the technical explanation:
   `[global IP address]` / `[source port]` / `[destination port]`. Use `[]` uniformly for this
   (never parentheses or other marks), for objects like the notebook as well as for terms.
   Annotate where it aids the reader — at a term's first or key appearances — rather than on
-  every repetition. **The explanation text (the lower half) takes no brackets: it uses the
+  every repetition. **Every story word that carries a mechanism gets its term, without
+  waiting to be asked** (crates [packets], building [data center], station [server],
+  sorting [switching], keeper [server program], letter [response], …); when writing or
+  revising a chapter, audit the whole chapter's story text for unannotated mechanism words
+  before reporting it done. Scenery metaphors (line, road, house) need none.
+  **The explanation text (the lower half) takes no brackets: it uses the
   technically correct terms from the start** (IP address, source port, NAT table, …), never the
-  story counterparts. (Rule set 2026-11-28; applied opportunistically as chapters are rewritten
-  or newly written.)
+  story counterparts. (Rule set 2026-11-28; strengthened 2026-12-28 at Atsushi's instruction
+  「言われなくても技術用語を括弧[]で書いてほしい」.)
 
 ## Interactivity
 

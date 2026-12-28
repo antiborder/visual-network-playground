@@ -229,7 +229,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "2. Room 443",
       title: "On the Board",
       story: {
-        text: "The keeper carries the photo to the Board, and puts it up.\nPip: \"It's up. It's really up.\"\nKeeper: \"This time, you watched it happen.\"\nPip: \"I watched the whole road from home. And the cause was here.\"\nKeeper: \"That is why you check. Always — with your own eyes.\"",
+        text: "The keeper carries the photo to the Board, and puts it up.\nPip: \"It's up. It's really up.\"\nKeeper: \"You saw it go up with your own eyes.\"\nPip: \"I watched the whole road from home. And the cause was here.\"\nKeeper: \"That is why you check. Always — with your own eyes.\"",
         illustration: <SceneBoardPosted />,
       },
       body: (

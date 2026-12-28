@@ -125,7 +125,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "1. The Building's Own Stretch",
       title: "Sorted to the Board",
       story: {
-        text: "The keeper sends the crates down the row, reading each name [MAC address].\nPip: \"You read the name. Not the number.\"\nKeeper: \"Inside the building, names do the sorting [switching].\"\nPip: \"The same as my house.\"\nKeeper: \"The same. Every inside is the same.\"",
+        text: "The keeper sends the crates down the row, reading each name [MAC address].\nPip: \"You read the name. Not the number [IP address].\"\nKeeper: \"Inside the building, names do the sorting [switching].\"\nPip: \"The same as my house.\"\nKeeper: \"The same. Every inside is the same.\"",
         illustration: <SceneSwitchDecision />,
       },
       body: (

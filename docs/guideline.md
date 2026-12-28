@@ -85,6 +85,8 @@ Where a Step has a picture-book "story" half above the technical explanation:
   dialogue connecting it to what came before, same as every earlier beat in the exchange.
 - Format dialogue as `Speaker: "quote"`, one line per utterance, separated by a line break — never
   chain multiple speakers' lines into one flowing sentence with embedded quotation marks.
+- Do not carry a scene on narration alone. Use dialogue exchange wherever the scene
+  allows; a story Step with no dialogue at all is a defect (Atsushi, 2026-12-29).
 - Never give one speaker three lines in a row. Break a longer explanation with the other
   character's acknowledgment or question in between (Atsushi, 2026-12-29).
 - The same ~50-word block cap and ~20-word single-sentence cap that apply to prose (see

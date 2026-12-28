@@ -114,7 +114,7 @@ export function DidItWorkWalkthroughDraft({
       section: "2. The Translation",
       title: "One Small Crate",
       story: {
-        text: "At Phone Station [smartphone], one small crate [packet] rolls out.\nNo photo inside. Only an asking [HTTP request]: please show me the Board.\nOn the asking, one word is written: GET.\nLast night the asking came with the photo: please put this up. That was POST.\nPip rides with the crate.",
+        text: "At Phone Station [smartphone], one small crate [packet] rolls out.\nNo photo inside. Only an asking [HTTP request]: please show me the Board.\nPip: \"Just asking, this time.\"\nOn the asking, one word is written: GET.\nLast night the asking came with the photo: please put this up. That was POST.\nPip rides with the crate.",
         illustration: <SceneOceanCrossing />,
       },
       body: (
@@ -159,7 +159,7 @@ export function DidItWorkWalkthroughDraft({
       section: "2. The Translation",
       title: "200 OK",
       story: {
-        text: "The keeper writes a letter [HTTP response]. At its head: 200 OK.\nWith the letter, the Board's page comes back, crate by crate.\nAt Phone Station, the crates are laid out by their numbers [sequence numbers], and built back [reassembly] into a page.",
+        text: "The keeper writes a letter [HTTP response]. At its head: 200 OK.\nKeeper: \"200 OK. Here is the Board.\"\nPip: \"Thank you.\"\nWith the letter, the Board's page comes back, crate by crate.\nAt Phone Station, the crates are laid out by their numbers [sequence numbers], and built back [reassembly] into a page.",
         illustration: <SceneReassembling />,
       },
       body: (
@@ -198,7 +198,7 @@ export function DidItWorkWalkthroughDraft({
       section: "3. Morning Again",
       title: "Every Time, From the Start",
       story: {
-        text: "Pip wants to see it once more. He closes the Board, and opens it again.\nThe same page comes back. In the dream, a new asking went out. The keeper read it from the start, and a new letter came home.",
+        text: "Pip: \"Once more.\"\nHe closes the Board, and opens it again.\nThe same page comes back.\nPip: \"Same page again.\" In the dream, a new asking went out. The keeper read it from the start, and a new letter came home.",
         illustration: <SceneOpeningBookmark />,
       },
       body: (

@@ -183,7 +183,7 @@ export function DidItWorkWalkthroughDraft({
       section: "3. Morning Again",
       title: "With His Own Eyes",
       story: {
-        text: "In his room, the page is on his screen.\nHis cheese is on the Board.\nPip: \"Dad! It's there!\"\nDad comes in, and leans over his shoulder.\nDad: \"It really is there.\"\nPip: \"I checked. With my own eyes.\"",
+        text: "Pip opens his eyes. In his room, the page is on his screen.\nHis cheese is on the Board.\nPip: \"Dad! It's there!\"\nDad comes in, and leans over his shoulder.\nDad: \"It really is there.\"\nPip: \"I checked. With my own eyes.\"",
         illustration: <SceneBoardPosted />,
       },
       body: (
@@ -198,7 +198,7 @@ export function DidItWorkWalkthroughDraft({
       section: "3. Morning Again",
       title: "Every Time, From the Start",
       story: {
-        text: "Pip: \"Once more.\"\nHe closes the Board, and opens it again.\nThe same page comes back.\nPip: \"Same page again.\" In the dream, a new asking went out. The keeper read it from the start, and a new letter came home.",
+        text: "Pip: \"Once more.\"\nHe closes the Board, and opens it again.\nPip closes his eyes. In the dream, a new asking went out.\nThe keeper read it from the start, and a new letter came home.\nPip opens his eyes. The same page is back.\nPip: \"Same page again.\"",
         illustration: <SceneOpeningBookmark />,
       },
       body: (

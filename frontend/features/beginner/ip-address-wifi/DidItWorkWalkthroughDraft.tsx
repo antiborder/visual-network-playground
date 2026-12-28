@@ -114,7 +114,7 @@ export function DidItWorkWalkthroughDraft({
       section: "2. The Translation",
       title: "One Small Crate",
       story: {
-        text: "At Phone Station, one small crate [packet] rolls out.\nNo photo inside. Only a request, with GET written on it.\nLast night was the other way. The photo itself went up — that was POST.\nToday the asking goes out, and the load comes back.\nThe road is the same road. Pip knows every stretch of it now.",
+        text: "At Phone Station [smartphone], one small crate [packet] rolls out.\nNo photo inside. Only an asking [HTTP request]: please show me the Board.\nOn the asking, one word is written: GET.\nLast night the asking came with the photo, crate by crate: please put this up. That was POST.\nPip rides with the crate, down the same road he now knows.",
         illustration: <SceneOceanCrossing />,
       },
       body: (
@@ -137,7 +137,7 @@ export function DidItWorkWalkthroughDraft({
       section: "2. The Translation",
       title: "The Keeper Reads It",
       story: {
-        text: "The building [data center]. The sorter [switch]. Room [port] 443.\nThe keeper [server program] takes the crate, and reads it.\nKeeper: \"Welcome to room 443. What are you asking for?\"\nPip: \"It's me. Pip. From last night.\"\nKeeper: \"Welcome, Pip. What are you asking for?\"\nHe does not remember. Not last night. Not the photo. Not Pip.",
+        text: "The crate rolls into the building [data center]. The sorter [switch] sends it to room [port] 443.\nThe keeper [server program] takes the crate, and reads it.\nKeeper: \"Welcome to room 443.\"\nPip: \"It's me. Pip. From last night.\"\nKeeper: \"Welcome, Pip. One moment.\"\nPip: \"You don't remember me?\"\nKeeper: \"I don't. I keep the Board, not the visitors.\"\nKeeper: \"Every asking, I read from the start.\"",
         illustration: <SceneStationMap />,
       },
       body: (
@@ -159,7 +159,7 @@ export function DidItWorkWalkthroughDraft({
       section: "2. The Translation",
       title: "200 OK",
       story: {
-        text: "The keeper writes a letter [HTTP response]. At its head: 200 OK.\nWith the letter, the Board's page comes back, crate by crate.\nAt Phone Station, the crates are laid in number order, and built back [reassembly] into a page.",
+        text: "The keeper writes a letter [HTTP response]. At its head: 200 OK.\nWith the letter, the Board's page comes back, crate by crate.\nAt Phone Station, the crates are laid in number order [sequence numbers], and built back [reassembly] into a page.",
         illustration: <SceneReassembling />,
       },
       body: (
@@ -183,7 +183,7 @@ export function DidItWorkWalkthroughDraft({
       section: "3. Morning Again",
       title: "With His Own Eyes",
       story: {
-        text: "Pip opens his eyes. The page is on his screen.\nHis cheese is on the Board.\nDad leans over his shoulder.\nDad: \"It's there. It really is there.\"\nPip: \"I checked. With my own eyes.\"",
+        text: "Back in his room, the page is on his screen.\nHis cheese is on the Board.\nPip: \"Dad! It's there!\"\nDad comes in, and leans over his shoulder.\nDad: \"It really is there.\"\nPip: \"I checked. With my own eyes.\"",
         illustration: <SceneBoardPosted />,
       },
       body: (
@@ -198,7 +198,7 @@ export function DidItWorkWalkthroughDraft({
       section: "3. Morning Again",
       title: "Every Time, From the Start",
       story: {
-        text: "Pip closes the Board, and opens it again.\nThe same page comes back. A new asking, a new letter.\nDad opens it on his own phone. The same page, for him too.\nPip: \"Every time, from the start.\"",
+        text: "Pip wants to see it once more. He closes the Board, and opens it again.\nThe same page comes back. In the dream, a new asking went out. The keeper read it from the start, and a new letter came home.",
         illustration: <SceneOpeningBookmark />,
       },
       body: (
@@ -208,8 +208,20 @@ export function DidItWorkWalkthroughDraft({
             page; it does not keep the visitors. That is statelessness, seen
             from the screen.
           </p>
+        </div>
+      ),
+    },
+    {
+      section: "3. Morning Again",
+      title: "The Same Page for Dad",
+      story: {
+        text: "Pip: \"Open it on yours too, Dad. See if it's there.\"\nDad opens the Board on his own phone.\nThe same page comes back, for him too.\nDad: \"Same page.\"\nPip: \"It really is up, then.\"",
+        illustration: <SceneOpeningBookmark />,
+      },
+      body: (
+        <div className="space-y-3">
           <p>
-            And the diagnosis from Chapter 10 now has its everyday form: did a
+            The diagnosis from Chapter 10 now has its everyday form: did a
             response come back, and what did it say? This morning it came back,
             and it said 200.
           </p>

@@ -161,7 +161,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "2. Room 443",
       title: "Back Together",
       story: {
-        text: "The keeper lays the crates in a long line, in number order, and builds the photo back [reassembly].\nKeeper: \"Four thousand, six hundred and forty-nine. All here.\"\nPip: \"All of them?\"\nKeeper: \"All. When even one is missing, the photo cannot be made. The set is set aside.\"\nPip: \"Last time — what happened here?\"\nKeeper: \"Your crates were coming in. I had the first of them in my hands.\"\nKeeper: \"Then this station went dark [server down]. Its machine broke.\"\nPip: \"In the middle of my sending?\"\nKeeper: \"In the middle. The rest of your crates came to a dark station.\"\nKeeper: \"Your set never completed. It could not be made.\"",
+        text: "The keeper lays the crates in a long line, in number order, and builds the photo back [reassembly].\nKeeper: \"Four thousand, six hundred and forty-nine. All here.\"\nPip: \"All of them?\"\nKeeper: \"All. When even one is missing, the photo cannot be made. The set is set aside.\"\nPip: \"Last time — what happened here?\"\nKeeper: \"Your crates were coming in. I had the first of them in my hands.\"\nKeeper: \"Then this station went dark [server down]. Its machine broke.\"\nPip: \"In the middle of my sending?\"\nKeeper: \"In the middle. The rest of your crates came to a dark station.\"\nKeeper: \"Your set never completed. It could not be made.\"\nPip: \"And the letter? That night, no letter came home.\"\nKeeper: \"I write letters only when I'm awake.\"\nKeeper: \"200, when it's here. 404, when it isn't.\"\nPip: \"And if you're dark?\"\nKeeper: \"If the building's front desk [gateway] can't reach me, it writes for me. 502. 504.\"\nKeeper: \"That night, there was no desk. So no letter at all.\"",
         illustration: <SceneReassembling />,
       },
       body: (
@@ -179,6 +179,18 @@ export function OnTheBoardWalkthroughDraft({
             was posted. No refusal was ever sent — a broken machine sends nothing —
             which is why no refusal ever reached the house: replies partway, then
             none, until the phone gave up waiting.
+          </p>
+          <p>
+            The letter Pip asked about is the HTTP response, and its first line
+            carries a status code. 200 OK means the request succeeded. 404 Not
+            Found means the server is awake and answering, but the thing asked for
+            is not there. The first digit is the kind: 2xx success, 3xx moved,
+            4xx the asking was wrong, 5xx the far side failed. When a gateway in
+            front of the server cannot get a proper answer from it, the gateway
+            answers instead: 502 Bad Gateway, or 504 Gateway Timeout when no
+            answer comes at all. That night there was no gateway, and the server
+            itself was down — so there was no response of any kind. No letter is
+            the darkest answer there is.
           </p>
         </div>
       ),

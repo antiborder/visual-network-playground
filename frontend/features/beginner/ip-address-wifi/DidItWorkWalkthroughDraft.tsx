@@ -97,7 +97,7 @@ export function DidItWorkWalkthroughDraft({
       section: "1. Morning",
       title: "Morning",
       story: {
-        text: "Pip wakes in his own bed.\nThe keeper's words are still with him. Check — with your own eyes.\nPip: \"With my own eyes, then.\"\nHe takes his phone, and taps the Board.\nThat tap, in the dream world, looks like this.",
+        text: "Pip wakes in his own bed.\nThe keeper's words are still with him. Check — with your own eyes.\nPip: \"With my own eyes, then.\"\nHe takes his phone, and taps the Board.\nPip closes his eyes, and steps into the dream world.",
         illustration: <ScenePipsHouse />,
       },
       body: (

@@ -72,7 +72,7 @@ export function SortedByNameWalkthroughDraft({
       section: "Welcome",
       title: "What you learn from this chapter",
       story: {
-        text: "Clerk: \"Off again?\"\nPip: \"Off again. But this time I'm not just seeing them off. I'm going with them.\"\nClerk: \"With them?\"\nPip: \"Last time, I only watched them leave. This time, I watch everything.\"\nClerk: \"That night, no letter ever came back here.\"\nClerk: \"Your station waited. All night.\"\nPip: \"Then I'll watch for the letter, too.\"\nClerk: \"Then watch closely. The Junction first.\"\nPip: \"The Junction first.\"",
+        text: "Clerk: \"Off again?\"\nPip: \"Off again. But this time I'm not just seeing them off. I'm going with them.\"\nClerk: \"With them?\"\nPip: \"Last time, I only watched them leave. This time, I watch everything.\"\nClerk: \"That night, no letter [response] ever came back here.\"\nClerk: \"Your station waited. All night.\"\nPip: \"Then I'll watch for the letter, too.\"\nClerk: \"Then watch closely. The Junction first.\"\nPip: \"The Junction first.\"",
         illustration: <ScenePipsPhone />,
       },
       body: (
@@ -80,13 +80,13 @@ export function SortedByNameWalkthroughDraft({
           <p>
             Last night, Pip learned that the photo never arrived — and decided: next
             time, he will watch the whole way. Tonight the journey begins again. His
-            phone addresses the crates as it always does. The difference is that Pip
+            phone addresses the packets as it always does. The difference is that Pip
             goes with them, stretch by stretch. The first stretch is the one inside the
-            house: from his own station to the Junction.
+            house: from his own device to the Junction.
           </p>
           <p>
-            What this chapter checks is how things are sorted inside the house. The
-            answer is not the number on the crates. It is the name.
+            What this chapter checks is how frames are forwarded inside the house. The
+            answer is not the IP address on the packets. It is the MAC address.
           </p>
           <ol className="list-decimal pl-5 space-y-0.5">
             <li>The First Stretch</li>
@@ -102,11 +102,12 @@ export function SortedByNameWalkthroughDraft({
       title: "The chapter at a glance",
       body: (
         <p>
-          In short: Pip rides with his crates along the inside stretch. At the Junction,
-          the Operator sorts by name, not by number — using a board that learns each
-          name&rsquo;s line from the crates that arrive, forgets quiet stations, and,
-          when a name is missing, sends the crate down every line at once. The stretch
-          ends with a cleared name: inside the house, a crate cannot get lost.
+          In short: Pip rides with his packets along the inside stretch. At the Junction,
+          the Operator switches by MAC address, not by IP address — using a MAC table
+          that learns each MAC address&rsquo;s port from the frames that arrive, forgets
+          quiet devices, and, when a MAC address is missing, floods the frame out every
+          port at once. It ends with the stretch cleared: inside the house, a packet
+          cannot get lost.
         </p>
       ),
       visual: <LanMap devices={houseDevices} conflictIds={new Set()} packet={null} />,
@@ -116,20 +117,20 @@ export function SortedByNameWalkthroughDraft({
       section: "1. The First Stretch",
       title: "On the Line",
       story: {
-        text: "The crates leave Pip's station and roll along the line.\nFour thousand, six hundred and forty-nine of them, in a long row — with Pip following behind.\nEvery line in the house leads to the Junction.\nPip: \"The Junction first. From here on, I don't look away.\"",
+        text: "The crates [packets] leave Pip's station and roll along the line.\nFour thousand, six hundred and forty-nine of them, in a long row — with Pip following behind.\nEvery line in the house leads to the Junction.\nPip: \"The Junction first. From here on, I don't look away.\"",
         illustration: <SceneWalkingSignal />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            Every line in the house runs to one place: the Junction. On this stretch
-            there is no choosing of roads — a frame leaving any station in the house
-            arrives at the Junction, and the only sorting in the house happens there,
-            on arrival.
+            Every device in the house connects to one place: the Junction. On this
+            stretch there is no choosing of routes — a frame leaving any device in the
+            house arrives at the Junction, and the only switching in the house happens
+            there, on arrival.
           </p>
           <p>
             Nothing in this chapter is demonstrated on the side. Everything the Operator
-            explains, he explains about these very crates, carrying this very photo.
+            explains, he explains about these very packets, carrying this very photo.
           </p>
         </div>
       ),
@@ -139,22 +140,22 @@ export function SortedByNameWalkthroughDraft({
       section: "2. At the Junction",
       title: "Sorted by Name",
       story: {
-        text: "Pip: \"Operator — did you see that? My crates were passed to the Gatekeeper's desk the moment they arrived.\"\nOperator: \"I sort by name.\"\nPip: \"You never looked at the number. And the number is the address — 203.0.113.50.\"\nOperator: \"The number [IP address] is the address for the whole journey. Inside the house, crates move by name [MAC address].\"\nOperator: \"On this stretch, the name on your crates is this station. I receive them, and pass them to the Gatekeeper.\"",
+        text: "Pip: \"Operator, hello — did you see that? My crates were passed to the Gatekeeper's desk the moment they arrived.\"\nOperator: \"Welcome, Pip. Sorting [switching] here is by name.\"\nPip: \"You never looked at the number. And the number is the address — 203.0.113.50.\"\nOperator: \"The number [IP address] is the address for the whole journey. Inside the house, crates move by name [MAC address].\"\nOperator: \"On this stretch, their name is this station. I receive them and pass them to the Gatekeeper.\"",
         illustration: <SceneSwitchDecision />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            Inside the house, forwarding is done by name: the MAC address. The Operator
+            Inside the house, forwarding is done by MAC address. The Operator
             reads the destination MAC address written on each frame. The IP address —
             203.0.113.50, the address of the whole journey — is not read on this stretch
             at all.
           </p>
           <p>
             And on this stretch, the destination MAC address is the Junction&rsquo;s own.
-            A frame leaving a station in the house for the outside is addressed, at this
+            A frame leaving a device in the house for the outside is addressed, at this
             layer, to the router. The Operator receives Pip&rsquo;s frames as their
-            addressee, and passes them across the station to the Gatekeeper&rsquo;s desk —
+            addressee, and passes them across the Junction to the Gatekeeper&rsquo;s desk —
             where the next stretch begins.
           </p>
         </div>
@@ -164,27 +165,27 @@ export function SortedByNameWalkthroughDraft({
       section: "2. At the Junction",
       title: "The Board",
       story: {
-        text: "Operator: \"Want to see my board [MAC table]?\"\nPip: \"Names, and lines... Oh — my name is being written.\"\nOperator: \"It wasn't there an hour ago. Your crates just taught it.\"\nPip: \"My crates did?\"\nOperator: \"When a crate arrives, I read the sender's name. I note the line it came from. That's how the board learns.\"\nPip: \"Then Dad's name — it's not here.\"\nOperator: \"Quiet stations fade from the board. Dad's station has been quiet.\"\nPip: \"And once it's written?\"\nOperator: \"I look up the destination's name, and send the crate down that line.\"",
+        text: "Operator: \"Want to see my board [MAC table]?\"\nPip: \"Names, and lines... Oh — my name is being written.\"\nOperator: \"It wasn't there an hour ago. Your crates just taught it.\"\nPip: \"My crates did?\"\nOperator: \"When a crate arrives, I read the sender's name [source MAC address]. I note the line it came from. That's how the board learns [learning].\"\nPip: \"Then Dad's name — it's not here.\"\nOperator: \"Quiet stations fade [aging] from the board. Dad's station has been quiet.\"\nPip: \"And once it's written?\"\nOperator: \"I look up the destination's name [destination MAC address], and send the crate down that line.\"",
         illustration: <SceneRecordBook />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            The board is the MAC table: a pairing of each station&rsquo;s MAC address
-            with the line that station can be reached on.
+            The MAC table pairs each device&rsquo;s MAC address with the port that
+            device can be reached on.
           </p>
           <p>
-            It is not written in advance. It is learned: when a frame arrives, the
-            switch notes the frame&rsquo;s source MAC address and the line it arrived
-            on. That is why Pip&rsquo;s name appears as his crates come in — his frames
+            It is not written in advance. It is built by learning: when a frame arrives,
+            the switch notes the frame&rsquo;s source MAC address and the port it arrived
+            on. That is why Pip&rsquo;s entry appears as his packets come in — his frames
             are the ones teaching it.
           </p>
           <p>
-            Entries do not last forever. A station that stays quiet is forgotten — its
-            entry is removed after a while. This is called aging. Dad&rsquo;s name is
-            missing because his station has sent nothing lately. A forgotten name is not
-            a lost one: the next frame for it is simply treated as unknown — which is
-            the next step.
+            Entries do not last forever. A device that stays quiet is forgotten — its
+            entry is removed after a while. This is called aging. Dad&rsquo;s entry is
+            missing because his device has sent nothing lately. A forgotten MAC address
+            is not a lost one: the next frame for it is simply treated as unknown —
+            which is the next step.
           </p>
         </div>
       ),
@@ -193,24 +194,25 @@ export function SortedByNameWalkthroughDraft({
       section: "2. At the Junction",
       title: "Not on the Board",
       story: {
-        text: "Pip: \"What about a crate for a name that isn't on the board? Does it get lost?\"\nOperator: \"I send it down every line. Every line but the one it came from.\"\nPip: \"Every line? Even the wrong stations?\"\nOperator: \"Even those. Only the right station takes it. The others leave it alone.\"\nPip: \"And that's it?\"\nOperator: \"The answer comes back. And then I know that name's line. It goes on the board.\"",
+        text: "Pip: \"What about a crate for a name that isn't on the board? Does it get lost?\"\nOperator: \"I send it down every line [flooding]. Every line but the one it came from.\"\nPip: \"Every line? Even the wrong stations?\"\nOperator: \"Even those. Only the right station takes it. The others leave it alone.\"\nPip: \"And that's it?\"\nOperator: \"Its answer comes back. And then I know that name's line. It goes on the board.\"",
         illustration: <SceneArpBroadcast />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            When the destination MAC address is not in the table, the switch floods the
-            frame: it sends it out on every line except the one it arrived on.
+            When the destination MAC address is not in the table, the switch uses
+            flooding: it sends the frame out on every port except the one it arrived on.
           </p>
           <p>
-            Every station on those lines receives it. Only the station whose name
+            Every device on those ports receives it. Only the device whose MAC address
             matches takes it in; the others ignore it.
           </p>
           <p>
             Flooding is not a failure — it is how the house handles not knowing, and it
-            repairs itself. When the addressed station answers, the reply&rsquo;s source
-            address teaches the switch that name&rsquo;s line, and the entry goes into
-            the table. From then on, frames for that name go down one line only.
+            repairs itself. When the addressed device answers, the reply&rsquo;s source
+            MAC address teaches the switch that MAC address&rsquo;s port, and the entry
+            goes into the table. From then on, frames for that MAC address go out one
+            port only.
           </p>
         </div>
       ),
@@ -226,15 +228,15 @@ export function SortedByNameWalkthroughDraft({
       body: (
         <div className="space-y-3">
           <p>
-            The first stretch is cleared. Inside the house, a frame for a known name
-            goes straight down its line, and a frame for an unknown name is flooded and
-            answered. There is no way for a crate to quietly vanish between Pip&rsquo;s
-            station and the Junction.
+            The first stretch is cleared. Inside the house, a frame for a known MAC
+            address goes straight out its port, and a frame for an unknown MAC address
+            is flooded and answered. There is no way for a packet to quietly vanish
+            between Pip&rsquo;s device and the Junction.
           </p>
           <p>
-            Pip watches his crates cross the station to the Gatekeeper&rsquo;s desk.
+            Pip watches his packets cross the Junction to the Gatekeeper&rsquo;s desk.
             Whatever happened to the photo, it happened further on. But before the
-            crates cross the gate, there is one thing at this desk to check: the record
+            packets cross the gate, there is one thing at this desk to check: the record
             of last time. That is the next chapter.
           </p>
         </div>
@@ -249,10 +251,10 @@ export function SortedByNameWalkthroughDraft({
           <p>What this chapter covered:</p>
           <ul className="list-disc pl-5 space-y-1">
             <li>Inside the house, frames are forwarded by MAC address. The IP address is the address of the whole journey, and it is not read on this stretch.</li>
-            <li>On this stretch, the destination MAC address is the Junction&rsquo;s own: the Operator receives the crates and passes them to the Gatekeeper&rsquo;s desk.</li>
-            <li>The MAC table pairs each name with a line. It learns from arriving frames&rsquo; source addresses, and quiet stations&rsquo; entries expire.</li>
-            <li>A name that is not in the table is flooded to every line except the one it came from. Only the addressed station takes the frame, and its reply puts the name into the table.</li>
-            <li>Inside the house, a crate cannot get lost. The photo vanished further on.</li>
+            <li>On this stretch, the destination MAC address is the Junction&rsquo;s own: the Operator receives the packets and passes them to the Gatekeeper&rsquo;s desk.</li>
+            <li>The MAC table pairs each MAC address with a port. It learns from arriving frames&rsquo; source MAC addresses, and quiet devices&rsquo; entries expire.</li>
+            <li>A frame whose destination MAC address is not in the table is flooded out every port except the one it came from. Only the addressed device takes the frame, and its reply puts its entry into the table.</li>
+            <li>Inside the house, a packet cannot get lost. The photo vanished further on.</li>
           </ul>
           <p>Next chapter: at the Gatekeeper&rsquo;s desk — the record of last time, and the numbers Pip never read.</p>
         </div>

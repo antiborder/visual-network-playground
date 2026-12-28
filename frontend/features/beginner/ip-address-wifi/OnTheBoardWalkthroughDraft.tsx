@@ -144,7 +144,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "2. Room 443",
       title: "The Keeper of Room 443",
       story: {
-        text: "The Board's station has rooms along its wall, each with a number.\nAt room [port] 443, the keeper [server program] is waiting.\nKeeper: \"Welcome to room 443. I keep the Board.\"\nPip: \"I'm Pip. My crates are for the Board. A photo — a magnificent cheese.\"\nKeeper: \"Then let me have them. One by one, in order.\"",
+        text: "The Board's station has rooms [ports] along its wall, each with a number.\nAt room [port] 443, the keeper [server program] is waiting.\nKeeper: \"Welcome to room 443. I keep the Board.\"\nPip: \"I'm Pip. My crates are for the Board. A photo — a magnificent cheese.\"\nKeeper: \"Then let me have them. One by one, in order.\"",
         illustration: <SceneStationMap />,
       },
       body: (
@@ -161,7 +161,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "2. Room 443",
       title: "Back Together",
       story: {
-        text: "The keeper lays the crates in a long line, in number order, and builds the photo back [reassembly].\nKeeper: \"Four thousand, six hundred and forty-nine. All here.\"\nPip: \"All of them?\"\nKeeper: \"All. When even one is missing, the photo cannot be made. The set is set aside.\"\nPip: \"Last time — what happened here?\"\nKeeper: \"Your crates were coming in. I had the first of them in my hands.\"\nKeeper: \"Then this station went dark. Its machine broke.\"\nPip: \"In the middle of my sending?\"\nKeeper: \"In the middle. The rest of your crates came to a dark station.\"\nKeeper: \"Your set never completed. It could not be made.\"",
+        text: "The keeper lays the crates in a long line, in number order, and builds the photo back [reassembly].\nKeeper: \"Four thousand, six hundred and forty-nine. All here.\"\nPip: \"All of them?\"\nKeeper: \"All. When even one is missing, the photo cannot be made. The set is set aside.\"\nPip: \"Last time — what happened here?\"\nKeeper: \"Your crates were coming in. I had the first of them in my hands.\"\nKeeper: \"Then this station went dark [server down]. Its machine broke.\"\nPip: \"In the middle of my sending?\"\nKeeper: \"In the middle. The rest of your crates came to a dark station.\"\nKeeper: \"Your set never completed. It could not be made.\"",
         illustration: <SceneReassembling />,
       },
       body: (
@@ -204,7 +204,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "3. The Answer Comes Home",
       title: "The Answer Comes Home",
       story: {
-        text: "The keeper writes a letter [response] of his own, and sends it back down the row.\nKeeper: \"My letter rides back. The same road, the other way.\"\nPip travels home with it, the whole road back.\nAt the gate, the Gatekeeper opens his big book [NAT table], and reads the pairing backwards.\nGatekeeper: \"Room 60001 — that's yours, Pip. Home it goes.\"\nAt Phone Station, it is delivered to his room — 51234.\nPip: \"It came back. All the way back.\"\nThe letter says one word: Posted.",
+        text: "The keeper writes a letter [response] of his own, and sends it back down the row.\nKeeper: \"My letter rides back. The same road, the other way.\"\nPip travels home with it, the whole road back.\nAt the gate, the Gatekeeper opens his big book [NAT table], and reads the pairing [mapping] backwards.\nGatekeeper: \"Room 60001 — that's yours, Pip. Home it goes.\"\nAt Phone Station, it is delivered to his room — 51234.\nPip: \"It came back. All the way back.\"\nThe letter says one word: Posted.",
         illustration: <SceneCheckpointReply />,
       },
       body: (
@@ -212,7 +212,7 @@ export function OnTheBoardWalkthroughDraft({
           <p>
             The reply retraces the road: the building&rsquo;s segment, the outside
             road, the gate. At the gate, the NAT table is read backwards — the
-            pairing written in Chapter 5 and watched in Chapter 9 — and the
+            mapping written in Chapter 5 and watched in Chapter 9 — and the
             destination is rewritten from 198.51.100.23, port 60001, to the
             phone&rsquo;s 192.168.1.10, port 51234. Chapter 5&rsquo;s promise, kept
             in full view: this is how answers come home.

@@ -69,7 +69,7 @@ export function JunctionByJunctionWalkthroughDraft({
       section: "Welcome",
       title: "What you learn from this chapter",
       story: {
-        text: "The crates stand at the Gatekeeper's desk.\nThe record is checked. The questions are answered.\nGatekeeper: \"Now they cross.\"\nPip: \"And I cross with them.\"\nGatekeeper: \"Then watch my hands, Pip. Every stroke.\"",
+        text: "The crates [packets] stand at the Gatekeeper's desk.\nThe record is checked. The questions are answered.\nGatekeeper: \"Now they cross.\"\nPip: \"And I cross with them.\"\nGatekeeper: \"Then watch my hands, Pip. Every stroke.\"",
         illustration: <SceneLanDesk />,
       },
       body: (
@@ -80,8 +80,8 @@ export function JunctionByJunctionWalkthroughDraft({
             and along the outside road to the Board&rsquo;s building.
           </p>
           <p>
-            Two things will be learned on the way. How the outside road works: junction
-            by junction, each keeper deciding only the next stretch. And what the
+            Two things will be learned on the way. How the outside road works: router
+            by router, each one deciding only the next hop. And what the
             outside road does not do: it keeps no record — which is why where the first
             photo vanished can never be found out.
           </p>
@@ -99,9 +99,9 @@ export function JunctionByJunctionWalkthroughDraft({
       title: "The chapter at a glance",
       body: (
         <p>
-          In short: Pip crosses the gate with the crates and rides the outside road. At
-          every junction, the router reads the destination IP address and forwards the
-          crates to the next hop, by a routing table of prefixes and next hops. No
+          In short: Pip crosses the gate with the packets and rides the outside road.
+          Each router reads the destination IP address and forwards the packets to
+          the next hop, by a routing table of prefixes and next hops. No
           router knows the whole path, and no one writes anything down. The stretch ends
           at the Board&rsquo;s building — with this time&rsquo;s journey fully watched,
           and one clue about last time: the Board&rsquo;s light went out that night.
@@ -128,7 +128,7 @@ export function JunctionByJunctionWalkthroughDraft({
             From this gate onward, the destination IP address and the destination port
             are never changed again, by anyone. Only the frame wrapping for each stretch
             is replaced, hop by hop. And Pip has never been past the gate: every
-            keeper from here on is a stranger.
+            router from here on is a stranger.
           </p>
         </div>
       ),
@@ -138,7 +138,7 @@ export function JunctionByJunctionWalkthroughDraft({
       section: "2. The Outside Road",
       title: "The First Junction",
       story: {
-        text: "The line runs on, to a junction bigger than the house's — lines leaving in every direction.\nPip: \"Which line is the Board's?\"\nKeeper: \"Read me the number.\"\nPip: \"203.0.113.50.\"\nThe keeper looks at his chart [routing table].\nKeeper: \"203... That whole district [prefix] goes down the third line.\"\nPip: \"You know the Board, then?\"\nKeeper: \"I know the next junction [next hop]. The place, I have never seen.\"",
+        text: "The line runs on, to a junction [router] bigger than the house's — lines leaving in every direction.\nPip: \"Which line is the Board's?\"\nKeeper: \"Read me the number [IP address].\"\nPip: \"203.0.113.50.\"\nThe keeper looks at his chart [routing table].\nKeeper: \"203... That whole district [prefix] goes down the third line.\"\nPip: \"You know the Board, then?\"\nKeeper: \"I know the next junction [next hop]. The place, I have never seen.\"",
         illustration: <SceneBeyondHouse />,
       },
       body: (
@@ -188,7 +188,7 @@ export function JunctionByJunctionWalkthroughDraft({
       section: "2. The Outside Road",
       title: "The Number Never Changes",
       story: {
-        text: "At the next junction, Pip watches the keepers re-wrap a crate for the next stretch.\nPip: \"You changed the wrapping.\"\nKeeper: \"The wrapping is for this stretch only. A new one at every junction.\"\nPip: \"And the label inside?\"\nKeeper: \"Untouched. The number [IP address] is read at every junction — and changed at none.\"",
+        text: "At the next junction, Pip watches the keepers re-wrap a crate for the next stretch.\nPip: \"You changed the wrapping [frame].\"\nKeeper: \"The wrapping is for this stretch only. A new one at every junction.\"\nPip: \"And the label inside?\"\nKeeper: \"Untouched. The number [IP address] is read at every junction — and changed at none.\"",
         illustration: <SceneRouterCloseup />,
       },
       body: (
@@ -196,8 +196,8 @@ export function JunctionByJunctionWalkthroughDraft({
           On each stretch, delivery is local, exactly as inside the house in Chapter 7:
           the frame is wrapped for that stretch, addressed to the next hop by its
           MAC address on that link. At each router the frame wrapping is stripped and
-          replaced. The IP address and the port inside are read at every junction and
-          changed at none — that is what makes the IP address the address of the whole
+          replaced. The IP address and the port inside are read by every router and
+          changed by none — that is what makes the IP address the address of the whole
           journey.
         </p>
       ),
@@ -218,7 +218,7 @@ export function JunctionByJunctionWalkthroughDraft({
             a router&rsquo;s table holds next hops, not history.
           </p>
           <p>
-            A packet dropped at a crowded junction leaves no trace there. Nobody is
+            A packet dropped by a crowded router leaves no trace there. Nobody is
             notified, and nothing is written. So the question &ldquo;where did the first
             photo vanish?&rdquo; has no answer stored anywhere — not because it was
             hidden, but because the road never wrote it down.
@@ -234,14 +234,14 @@ export function JunctionByJunctionWalkthroughDraft({
       section: "3. What No One Wrote Down",
       title: "The Last Junction",
       story: {
-        text: "The last junction. Beyond it, one line runs to the building's lights.\nPip: \"Is that the Board's building?\"\nKeeper: \"It is. From here, the line is the building's own.\"\nPip: \"Last time, my photo never arrived. I never got this far.\"\nKeeper: \"When was that?\"\nPip: \"Last night.\"\nKeeper: \"Hm. Last night, the Board's light went out — partway through the night.\"\nPip: \"Went out?\"\nKeeper: \"Dark, the whole station. It was back by morning.\"\nFar off, at the end of the line, the Board's building stands.\nPip: \"Almost there — and I watched the whole outside road.\"\nPip: \"...This time.\"",
+        text: "The last junction. Beyond it, one line runs to the building's lights.\nPip: \"Is that the Board's building?\"\nKeeper: \"It is. From here, the line is the building's own.\"\nPip: \"Last time, my photo never arrived. I never got this far.\"\nKeeper: \"When was that?\"\nPip: \"Last night.\"\nKeeper: \"Hm. Last night, the Board's light went out — partway through the night.\"\nPip: \"Went out?\"\nKeeper: \"Dark, the whole station [server]. It was back by morning.\"\nFar off, at the end of the line, the Board's building stands.\nPip: \"Almost there — and I watched the whole outside road.\"\nPip: \"...This time.\"",
         illustration: <SceneOceanCrossing />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            The outside road is done: the gate, the junctions, the far edge — all of it
-            watched, this time, and nothing lost that Pip could see. The crates pass to
+            The outside road is done: the gate, the routers, the far edge — all of it
+            watched, this time, and nothing lost that Pip could see. The packets pass to
             the building&rsquo;s own network segment, the last piece of the road.
           </p>
           <p>
@@ -264,7 +264,7 @@ export function JunctionByJunctionWalkthroughDraft({
             <li>No router knows the whole path. The path is the sum of local decisions, and it is written down nowhere.</li>
             <li>The destination IP address and port never change on the road. Only the frame wrapping is stripped and replaced at each router.</li>
             <li>Outside routers keep no record of individual packets. Where the first photo vanished cannot be known from the road — it never wrote anything down.</li>
-            <li>This time, the crates crossed the outside road watched at every stretch.</li>
+            <li>This time, the packets crossed the outside road watched at every stretch.</li>
           </ul>
           <p>Next chapter: the building&rsquo;s own network segment — and the posting.</p>
         </div>

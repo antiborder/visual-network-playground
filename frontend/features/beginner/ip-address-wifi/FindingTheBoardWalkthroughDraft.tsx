@@ -63,18 +63,19 @@ export function FindingTheBoardWalkthroughDraft({
       section: "Welcome",
       title: "What you learn from this chapter",
       story: {
-        text: "Tonight is the night.\nPip is back in his room, phone in paw.\nTonight, the cheese photo goes to the Cheese-Lovers' Board.\nHe opens the Board.\nThere it is: cheeselovers.com.\nPip: \"There you are. Now — I just send the photo.\"\nBut the screen shows only a name. No number anywhere.\nPip: \"Where are you, really?\"\nHis eyes are getting heavy.",
+        text: "Tonight is the night.\nPip is back in his room, phone in paw.\nTonight, the cheese photo goes to the Cheese-Lovers' Board.\nHe opens the Board.\nThere it is: cheeselovers.com.\nPip: \"There you are. Now — I just send the photo.\"\nBut the screen shows only a name [domain name]. No number [IP address] anywhere.\nPip: \"Where are you, really?\"\nHis eyes are getting heavy.",
         illustration: <SceneOpeningBookmark />,
       },
       body: (
         <div className="space-y-3">
           <p>
             The photo has been to Dad&rsquo;s PC. It has never left the house. The Board is
-            somewhere outside — and all Pip has is its name.
+            somewhere outside the local network — and all Pip has is its domain name.
           </p>
           <p>
-            Before anything can be sent, the name has to become a number. That is this
-            chapter: how a name is looked up, one step at a time, by asking.
+            Before anything can be sent, the domain name has to be resolved to an IP
+            address. That is this chapter: how DNS looks a domain name up, one step at a
+            time, by asking.
           </p>
           <ol className="list-decimal pl-5 space-y-0.5">
             <li>Only a Name</li>
@@ -94,10 +95,11 @@ export function FindingTheBoardWalkthroughDraft({
       },
       body: (
         <p>
-          In short: Pip goes to the Junction with a name and no number. The Operator there
-          cannot answer himself — his book knows only this house. So he asks on Pip&rsquo;s
-          behalf, one step at a time, and the answers come back as notes. At the end, Pip
-          holds a number. Only then does the cheese appear.
+          In short: Pip arrives at the Junction with a domain name and no IP address. The
+          Operator, acting as resolver, cannot answer from what he already knows, which
+          covers only the house. So he asks on Pip&rsquo;s behalf, one step at a time, and
+          each answer returns as a response. At the end, Pip has an IP address. Only then
+          does the cheese photo appear.
         </p>
       ),
       visual: <LanMap devices={houseDevices} conflictIds={new Set()} packet={null} />,
@@ -107,19 +109,20 @@ export function FindingTheBoardWalkthroughDraft({
       section: "1. Only a Name",
       title: "To Send a Photo",
       story: {
-        text: "Pip blinks.\nHe is at the Junction, on the platform.\nNo crates. Nothing in his paws.\nThe Operator is waiting by his desk.\nOperator: \"Ready to send that photo of yours?\"\nPip: \"I need the Board's number first.\"\nOperator: \"And what number do you have?\"\nPip: \"I don't have a number. I only have the name.\"\nPip: \"Cheeselovers.com.\"\nOperator: \"Then we ask.\"",
+        text: "Pip blinks.\nHe is at the Junction, on the platform.\nNo crates [packets]. Nothing in his paws.\nThe Operator [resolver] is waiting by his desk.\nOperator: \"Ready to send that photo of yours?\"\nPip: \"I need the Board's number first.\"\nOperator: \"And what number do you have?\"\nPip: \"I don't have a number. I only have the name.\"\nPip: \"Cheeselovers.com.\"\nOperator: \"Then we ask.\"",
         illustration: <SceneLanDesk />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            A photo travels by number, like everything on the line. A name is what people
-            remember; a number is what the line delivers to. The two are not the same
-            thing, and one has to be turned into the other before anything moves.
+            Packets are addressed by IP address. A domain name is what people remember;
+            an IP address is what delivery uses. The two are not the same thing, and the
+            domain name has to be resolved to an IP address before anything is sent.
           </p>
           <p>
-            Notice when this happens: before any splitting, before any address is written.
-            The lookup comes first — the rest of the sending is built on its answer.
+            Notice when this happens: before the photo is split into packets, and before
+            any destination address is written on them. The DNS lookup comes first — the
+            rest of the sending is built on its answer.
           </p>
         </div>
       ),
@@ -129,19 +132,20 @@ export function FindingTheBoardWalkthroughDraft({
       section: "1. Only a Name",
       title: "The Operator Asks for You",
       story: {
-        text: "Pip: \"Can't you just look it up in your book?\"\nThe Operator pats his book.\nOperator: \"This book knows this house. Every station, every number — in here.\"\nOperator: \"Outside names are not in it.\"\nPip: \"Then who knows?\"\nOperator: \"Nobody knows all of it. That's not how names work.\"\nOperator: \"I ask from this station. One step at a time.\"\nOperator: \"First — the oldest desk of all. Wait here.\"",
+        text: "Pip: \"Can't you just look it up in your book?\"\nThe Operator pats his book.\nOperator: \"This book knows this house. Every station [device], every number — in here.\"\nOperator: \"Outside names are not in it.\"\nPip: \"Then who knows?\"\nOperator: \"Nobody knows all of it. That's not how names work.\"\nOperator: \"I ask from this station. One step at a time.\"\nOperator: \"First, the Old Root — oldest desk of all. Wait here while I ask him.\"",
         illustration: <SceneWhoToAskFirst />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            There is no single book of every name in the world. The knowledge is spread
-            out, desk by desk, and each desk knows one step.
+            There is no single directory of every domain name in the world. DNS records
+            are distributed among name servers, and each name server is responsible for
+            one part of the hierarchy.
           </p>
           <p>
-            So the asking is done by one asker, from one place, following the steps in
-            order. Pip stays at the Junction. What travels is the question — and the
-            answers that come back.
+            So one resolver does the asking, following the referrals in order. Pip stays
+            at the Junction. What travels is the DNS query — and the responses that come
+            back.
           </p>
         </div>
       ),
@@ -151,18 +155,20 @@ export function FindingTheBoardWalkthroughDraft({
       section: "2. Asking in Steps",
       title: "The Old Root",
       story: {
-        text: "A note comes back down the line.\nThe Operator reads it aloud.\nOperator: \"From the Root Desk. 'Ask me for a district, not a door.'\"\nOperator: \"'For .com, ask Dottie.'\"\nPip: \"That's not the number.\"\nOperator: \"It's the first step.\"\nOperator: \"That's the Old Root — the oldest desk there is. His book holds only the big districts.\"\nPip: \"Districts?\"\nOperator: \"Read the name from the right. The last part — .com — is the district.\"",
+        text: "A note [response] comes back down the line.\nThe Operator reads it aloud.\nOperator: \"From the Root Desk [root name server]. 'Ask me for a district [top-level domain], not a door.'\"\nOperator: \"'For .com, ask Dottie.'\"\nPip: \"That's not the number.\"\nOperator: \"It's the first step.\"\nOperator: \"That's the Old Root — the oldest desk there is. His book holds only the big districts.\"\nPip: \"Districts?\"\nOperator: \"Read the name from the right. The last part — .com — is the district.\"\nOperator: \"Dottie keeps that district. She's next.\"",
         illustration: <SceneStartingFromTop />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            Names are built in layers, and they are read from the right: the rightmost
-            part is the widest district, and each part to the left narrows it down.
+            Domain names are hierarchical, and they are read from the right: the
+            rightmost label is the top-level domain, and each label to the left narrows
+            it down.
           </p>
           <p>
-            The first desk — the root — does not know any station&rsquo;s number. It knows
-            who keeps each district. That is all, and it is enough to start.
+            The root name server does not know the Board&rsquo;s IP address. It knows
+            where to ask about each top-level domain — for .com, the .com name server.
+            That referral is all it gives, and it is enough to start.
           </p>
         </div>
       ),
@@ -171,18 +177,20 @@ export function FindingTheBoardWalkthroughDraft({
       section: "2. Asking in Steps",
       title: "Dottie",
       story: {
-        text: "The Operator sends the question on.\nThis time the note is back in a flash.\nOperator: \"From the .com Desk. Dottie writes:\"\nOperator: \"'cheeselovers.com is kept by Brie. Ask her.'\"\nPip: \"Still not the number!\"\nOperator: \"Dottie's desk is the busiest there is. She keeps who keeps every name in .com.\"\nOperator: \"The numbers themselves — not her job.\"",
+        text: "The Operator sends the question [DNS query] on.\nThis time the note is back in a flash.\nOperator: \"From the .com Desk [top-level-domain name server]. Dottie writes:\"\nOperator: \"'cheeselovers.com is kept by Brie. Ask her.'\"\nPip: \"Still not the number!\"\nOperator: \"Dottie's desk is the busiest there is. She keeps who keeps every name in .com.\"\nOperator: \"The numbers themselves — not her job.\"\nOperator: \"Brie keeps the Board's name itself. She's next.\"",
         illustration: <SceneTwoCounters />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            The district desk also has no number for Pip. What it has is a pointer: the
-            name of the one keeper who looks after this particular name.
+            The .com name server — the top-level-domain (TLD) name server — also has no
+            IP address for Pip. What it returns is a referral: the authoritative name
+            server responsible for cheeselovers.com.
           </p>
           <p>
-            Each desk hands the question down one level. Nobody so far has failed — this
-            is simply how the answer is stored: in steps, not in one place.
+            Each response sends the resolver one level down the hierarchy. Nobody so far
+            has failed — this is simply how DNS data is distributed: in steps, not in one
+            place.
           </p>
         </div>
       ),
@@ -191,18 +199,19 @@ export function FindingTheBoardWalkthroughDraft({
       section: "2. Asking in Steps",
       title: "Brie",
       story: {
-        text: "The Operator sends the question on, one last time.\nA note comes back, and this one feels different.\nOperator: \"From Brie's desk. She writes:\"\nOperator: \"'cheeselovers.com? That's us.'\"\nOperator: \"'The number is 203.0.113.50.'\"\nPip: \"That's it? That's the Board?\"\nOperator: \"That's the Board.\"\nThe Operator opens his notebook and writes the number down, carefully.",
+        text: "The Operator sends the question on, one last time.\nA note comes back, and this one feels different.\nOperator: \"From Brie's desk [authoritative name server]. She writes:\"\nOperator: \"'cheeselovers.com? That's us.'\"\nOperator: \"'The number is 203.0.113.50.'\"\nPip: \"That's it? That's the Board?\"\nOperator: \"That's the Board.\"\nThe Operator opens his notebook [cache] and writes the number down, carefully.",
         illustration: <SceneRecordBook />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            The last desk is the name&rsquo;s own keeper — the one place that actually
-            holds the number. Three asks, and the answer is a number: 203.0.113.50.
+            The last name server is authoritative for cheeselovers.com — the one that
+            actually holds its IP address. After three queries, the answer is an IP
+            address: 203.0.113.50.
           </p>
           <p>
-            That is the whole shape of the lookup: a name goes in, a number comes out,
-            and in between, each desk knew exactly one step.
+            That is the whole shape of a DNS lookup: a domain name goes in, an IP address
+            comes out, and in between, each name server knew exactly one step.
           </p>
         </div>
       ),
@@ -212,19 +221,19 @@ export function FindingTheBoardWalkthroughDraft({
       section: "3. The Answer",
       title: "A Note With a Time Limit",
       story: {
-        text: "Pip leans over the notebook.\nNext to the number, the Operator stamps a time.\nPip: \"What's the stamp for?\"\nOperator: \"How long this note can be trusted.\"\nOperator: \"Numbers can change. The Board might move to a new number one day.\"\nOperator: \"Names don't change. So when the time runs out, we ask again.\"\nPip: \"And until then?\"\nOperator: \"Until then, we just read the note. No asking needed.\"",
+        text: "Pip leans over the notebook.\nNext to the number, the Operator stamps a time limit [TTL].\nPip: \"What's the stamp for?\"\nOperator: \"How long this note [cached answer] can be trusted.\"\nOperator: \"Numbers can change. The Board might move to a new number one day.\"\nOperator: \"Names don't change. So when the time runs out, we ask again.\"\nPip: \"And until then?\"\nOperator: \"Until then, we just read the note. No asking needed.\"",
         illustration: <SceneHowLongToRemember />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            The answer is kept — in the Operator&rsquo;s notebook — but only for a while.
-            The stamp is the answer&rsquo;s time limit.
+            The resolver caches the answer, but only for a while. The time limit on the
+            cached answer is its TTL (time to live).
           </p>
           <p>
-            Keeping the answer saves asking every time. The time limit keeps the kept
-            answer honest: numbers can change, and an old note could point at the wrong
-            place.
+            Caching saves repeating the lookup every time. The TTL limits how long the
+            cached answer can be trusted: IP addresses can change, and an old cached
+            answer could point at the wrong place.
           </p>
         </div>
       ),
@@ -239,12 +248,14 @@ export function FindingTheBoardWalkthroughDraft({
       body: (
         <div className="space-y-3">
           <p>
-            Only now — with the address settled — does the cheese enter the story. That
-            order is the real order: first find out where a thing is going, then pack it.
+            Only now — with the IP address resolved — is the photo brought in. That order
+            is the real order: first resolve the destination, then divide the data into
+            packets.
           </p>
           <p>
-            The number is in the notebook: 203.0.113.50. Next chapter, the photo is split,
-            labelled with that number — and meets the house&rsquo;s one way out.
+            The cached IP address is 203.0.113.50. Next chapter, the photo is split into
+            packets, addressed to that IP address — and sent toward the gateway, the
+            house&rsquo;s one way out.
           </p>
         </div>
       ),
@@ -257,11 +268,11 @@ export function FindingTheBoardWalkthroughDraft({
         <div className="space-y-3">
           <p>What this chapter covered:</p>
           <ul className="list-disc pl-5 space-y-1">
-            <li>A name and a number are different things; sending needs the number.</li>
-            <li>The lookup happens before anything is split or addressed.</li>
-            <li>No one desk knows everything — the Operator asks in steps: root, then the district desk, then the name&rsquo;s own keeper.</li>
-            <li>Names are read from the right; each part narrows the search.</li>
-            <li>The answer is a number — and it is kept in a note with a time limit, because numbers can change and names don&rsquo;t.</li>
+            <li>A domain name and an IP address are different things; sending needs the IP address.</li>
+            <li>The DNS lookup happens before any data is split into packets or addressed.</li>
+            <li>No single name server knows everything — the resolver asks in steps: root name server, then the top-level-domain name server, then the authoritative name server.</li>
+            <li>Domain names are read from the right; each label narrows the search.</li>
+            <li>The answer is an IP address — and it is cached with a TTL, because IP addresses can change while the domain name stays the same.</li>
           </ul>
           <p>Next chapter: the photo leaves the house.</p>
         </div>

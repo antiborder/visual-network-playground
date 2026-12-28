@@ -60,18 +60,19 @@ export function SeeingItAllAtOnceWalkthroughDraft({
       section: "Welcome",
       title: "What you learn from this chapter",
       story: {
-        text: "The dream is not over.\nThe crates are gone, out on the main line.\nAnd Pip is walking home along the house's line, well pleased.\nPip: \"It went out. It's on its way.\"",
+        text: "The dream is not over.\nThe crates [packets] are gone, out on the main line.\nAnd Pip is walking home along the house's line, well pleased.\nPip: \"It went out. It's on its way.\"",
         illustration: <SceneStationMap />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            This chapter teaches nothing new. Instead, the whole journey — the number
-            lent by the line, the name looked up in steps, the way out and its rewriting —
-            is told once, end to end, through one question: who knew what?
+            This chapter teaches nothing new. Instead, the whole journey — the IP
+            address assigned by DHCP, the domain name resolved in steps, the way out and
+            its source-address rewriting — is told once, end to end, through one
+            question: who knew what?
           </p>
           <p>
-            Every keeper Pip met knew one piece of the road. So did Pip. Remembering who
+            Everyone Pip met knew one piece of the journey. So did Pip. Remembering who
             knew what is how the journey becomes one shape — and it is also how the
             morning&rsquo;s news will make sense.
           </p>
@@ -95,8 +96,8 @@ export function SeeingItAllAtOnceWalkthroughDraft({
       body: (
         <p>
           The sending is over, and this is the walk home after it. Nothing is left to do
-          — which is exactly why this chapter can look back. Ahead of Pip, one station on
-          his road is still lit.
+          — which is exactly why this chapter can look back. Ahead of Pip, one device on
+          his way home is still lit.
         </p>
       ),
     },
@@ -110,9 +111,10 @@ export function SeeingItAllAtOnceWalkthroughDraft({
       },
       body: (
         <p>
-          Momo&rsquo;s station stands beside Pip&rsquo;s, on his way home. She knows the
-          house&rsquo;s line from her own night on it. What she has never seen is anything
-          past her own stretch — so the outside road is what she asks for.
+          Momo, the hallway lamp, stands on Pip&rsquo;s way home. She knows the
+          house&rsquo;s local network from her own night on it. What she has never seen is
+          anything past her own stretch of it — so what lies beyond the house is what
+          she asks about.
         </p>
       ),
       visual: <LanMap devices={houseDevices} conflictIds={new Set()} packet={null} />,
@@ -121,18 +123,19 @@ export function SeeingItAllAtOnceWalkthroughDraft({
       section: "2. Telling Momo",
       title: "A Name, Asked in Pieces",
       story: {
-        text: "Momo: \"Tell me the parts I don't know. The outside parts.\"\nPip: \"The Board is far away. I didn't know its number. I only knew its name.\"\nMomo: \"A name isn't a number.\"\nPip: \"So the Operator asked for me, from the Junction. One step at a time.\"\nPip: \"The Old Root knew one step. Dottie knew the next. Brie knew the number itself.\"\nMomo: \"Nobody knew the whole thing?\"\nPip: \"Nobody. The answer came back in pieces: 203.0.113.50.\"",
+        text: "Momo: \"Tell me the parts I don't know. The outside parts.\"\nPip: \"The photo was for the Board, far away.\"\nPip: \"I didn't know its number [IP address] — only its name [domain name].\"\nMomo: \"A name isn't a number.\"\nPip: \"So the Operator asked for me, from the Junction. One step at a time.\"\nPip: \"The Old Root knew one step. Dottie knew the next. Brie knew the number itself.\"\nMomo: \"Nobody knew the whole thing?\"\nPip: \"Nobody. The answer came back in pieces: 203.0.113.50.\"",
         illustration: <SceneWhoToAskFirst />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            The lookup, retold: three desks, three partial answers, one number. Not one
-            of them could have answered alone.
+            The lookup, retold: three DNS servers, three partial answers, one IP
+            address. Not one of them could have answered alone.
           </p>
           <p>
-            That is not a flaw in the system. It is the system: knowledge about names is
-            kept in steps, on purpose, by the desks whose step it is.
+            That is not a flaw in the system. It is the system: knowledge about domain
+            names is kept in steps, on purpose, by the DNS servers responsible for each
+            step.
           </p>
         </div>
       ),
@@ -141,14 +144,15 @@ export function SeeingItAllAtOnceWalkthroughDraft({
       section: "2. Telling Momo",
       title: "The Way Out",
       story: {
-        text: "Pip: \"Then the crates went back to the Junction, and out.\"\nPip: \"Well — the Gatekeeper stopped them first. Our numbers mean nothing outside.\"\nMomo: \"Nothing?\"\nPip: \"Every house has a ten. So the Gatekeeper rewrote the return address, to the house's outside number.\"\nPip: \"And wrote the pairing in his book, so an answer can find its way back.\"",
+        text: "Pip: \"Then the crates went back to the Junction, and out.\"\nPip: \"Well — the Gatekeeper stopped them first. Our numbers [private IP addresses] mean nothing outside.\"\nMomo: \"Nothing?\"\nPip: \"Every house has a ten.\"\nPip: \"So the Gatekeeper rewrote the return address [source address] — to the house's outside number [global IP address].\"\nPip: \"And wrote the pairing in his book [NAT table], so an answer can find its way back.\"",
         illustration: <SceneGatewayDoor />,
       },
       body: (
         <p>
-          The way out, retold: the stop at the exit desk, the rewriting, and the book.
-          The Gatekeeper&rsquo;s knowledge is his desk&rsquo;s stretch — the pairing of
-          inside and outside. What happens past his desk, his book does not say.
+          The way out, retold: the stop for NAT, the source-address rewriting, and the
+          NAT table. The Gatekeeper&rsquo;s knowledge covers the pairing of the inside
+          and outside addresses. What happens beyond the house, the NAT table does not
+          say.
         </p>
       ),
     },
@@ -156,18 +160,19 @@ export function SeeingItAllAtOnceWalkthroughDraft({
       section: "2. Telling Momo",
       title: "Nobody Knows the Whole Road",
       story: {
-        text: "Pip: \"Everyone I met knew one piece of it.\"\nMomo: \"Of the road?\"\nPip: \"The Clerk knows the line. The Address Clerk knows the numbers he lent out.\"\nPip: \"Out there, it was the same. One step each.\"\nMomo: \"And you? You walked the whole thing.\"\nPip: \"I never saw past the Junction. I only know the crates went out.\"",
+        text: "Pip: \"Everyone I met knew one piece of it.\"\nMomo: \"Of the road?\"\nPip: \"The Clerk knows the line. The Address Clerk knows the numbers [IP addresses] he lent out.\"\nPip: \"Out there, it was the same. One step each.\"\nMomo: \"And you? You walked the whole thing.\"\nPip: \"I never saw past the Junction. I only know the crates went out.\"",
         illustration: <SceneStationMap />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            Here is the chapter&rsquo;s one idea, said plainly: nobody — not the keepers,
-            not Pip — has seen the whole road. Each one knows the stretch at their own
-            desk.
+            Here is the chapter&rsquo;s one idea, said plainly: nobody — not the servers
+            and programs Pip met, not Pip — has seen the whole journey. Each one knows
+            only its own stretch of it.
           </p>
           <p>
-            Pip&rsquo;s own knowledge ends at the Junction. He watched the crates go out.
+            Pip&rsquo;s own knowledge ends at the Junction. He watched the packets go
+            out.
             Going out and arriving are two different things, and he has only seen one of
             them.
           </p>
@@ -222,7 +227,7 @@ export function SeeingItAllAtOnceWalkthroughDraft({
         <div className="space-y-3">
           <p>
             Pip checks with his own eyes, the way Dad did — and the Board is empty of his
-            cheese. Wherever the crates went after the Junction, they did not arrive.
+            cheese. Wherever the packets went after the Junction, they did not arrive.
           </p>
           <p>
             The beginner track ends on a resolve, not an answer: next time, he will not
@@ -239,10 +244,10 @@ export function SeeingItAllAtOnceWalkthroughDraft({
         <div className="space-y-3">
           <p>The whole beginner track, in the shape of who knew what:</p>
           <ul className="list-disc pl-5 space-y-1">
-            <li>The Address Clerk knows the numbers he lent out — and his ledger keeps them unique.</li>
-            <li>The DNS desks each know one step of a name; the answer comes back in pieces.</li>
-            <li>The Gatekeeper knows the pairing at the way out — inside number to outside number, in his book.</li>
-            <li>The Junction&rsquo;s keepers know the house. Past the Junction, nobody Pip met knows anything.</li>
+            <li>The Address Clerk knows the IP addresses he lent out — and his DHCP lease records keep them unique.</li>
+            <li>The DNS servers each know one step of resolving a domain name; the answer comes back in pieces.</li>
+            <li>The Gatekeeper knows the pairing at the way out — inside address to outside address, recorded in the NAT table.</li>
+            <li>The programs at the Junction know the house&rsquo;s local network. Past the Junction, nobody Pip met knows anything.</li>
             <li>Pip knows the sending. Arrival is the part he never saw.</li>
           </ul>
           <p>

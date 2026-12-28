@@ -70,21 +70,21 @@ export function Room443WalkthroughDraft({
       section: "Welcome",
       title: "What you learn from this chapter",
       story: {
-        text: "The crates roll across the Junction, to the Gatekeeper's desk — and stop.\nBefore the gate, Pip wants one thing.\nPip: \"Wait. Before they cross — I want to check last time.\"\nGatekeeper: \"Last time?\"\nPip: \"The record. It's in your book.\"",
+        text: "The crates [packets] roll across the Junction, to the Gatekeeper's desk — and stop.\nBefore the gate, Pip wants one thing.\nPip: \"Wait. Before they cross — I want to check last time.\"\nGatekeeper: \"Last time?\"\nPip: \"The record. It's in your book [NAT table].\"",
         illustration: <SceneLanDesk />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            The inside stretch is checked — Chapter 7 watched it, crate by crate. Now
-            the crates stand at the Gatekeeper&rsquo;s desk, about to cross the gate.
-            Before they do, Pip stops. The one piece of written evidence in this whole
-            story is here: the record of last time&rsquo;s sending, one line in the
-            Gatekeeper&rsquo;s book.
+            The local network segment is checked — Chapter 7 watched it, packet by
+            packet. Now the packets are at the router, about to be sent outside.
+            Before they are, Pip stops. The one piece of written evidence in this whole
+            story is here: the record of last time&rsquo;s sending, one entry in the
+            NAT table.
           </p>
           <p>
-            Reading that line closely teaches this chapter&rsquo;s subject: an address
-            is not finished at the number. It needs a room as well.
+            Reading that entry closely teaches this chapter&rsquo;s subject: an address
+            is not finished at the IP address. It needs a port as well.
           </p>
           <ol className="list-decimal pl-5 space-y-0.5">
             <li>Questions First</li>
@@ -102,12 +102,13 @@ export function Room443WalkthroughDraft({
       title: "The chapter at a glance",
       body: (
         <p>
-          In short: at the desk, before this time&rsquo;s crates cross, Pip checks last
-          time&rsquo;s departure, doubt by doubt — the address, the going out, the
-          rewriting. All of it was right. Along the way he finds two
-          numbers on the crates that he never read before: a room on the Board&rsquo;s
-          side, and a room on his own. Four numbers together name one conversation. The
-          cause of the failure is not in the book — the book ends at the gate.
+          In short: at the router, before this time&rsquo;s packets are sent outside,
+          Pip checks last time&rsquo;s departure, doubt by doubt — the address, the
+          sending out, the rewriting. All of it was right. Along the way he finds two
+          numbers on the packets that he never read before: a destination port on the
+          Board&rsquo;s side, and a source port on his own. Four numbers together name
+          one conversation. The cause of the failure is not in the NAT table — the
+          NAT table records only what happened at the router.
         </p>
       ),
       visual: <LanMap devices={houseDevices} conflictIds={new Set()} packet={null} />,
@@ -128,9 +129,10 @@ export function Room443WalkthroughDraft({
             at a time, and check each against the record.
           </p>
           <p>
-            The record is the book from Chapter 5 — the pairing written when last
-            time&rsquo;s crates went out. Everything the gate knows about that night is
-            in one line of it. This time&rsquo;s crates wait at the desk while he reads.
+            The record is the NAT table from Chapter 5 — the mapping written when last
+            time&rsquo;s packets went out. Everything the router knows about that night
+            is in one entry of it. This time&rsquo;s packets wait at the router while he
+            reads.
           </p>
         </div>
       ),
@@ -145,10 +147,10 @@ export function Room443WalkthroughDraft({
       },
       body: (
         <p>
-          Doubt one, cleared. The destination in the book is the number the lookup
-          produced in Chapter 4 — the Board&rsquo;s own keeper&rsquo;s answer, written
-          into the Operator&rsquo;s note and copied from there. No slip anywhere along
-          that chain.
+          Doubt one, cleared. The destination IP address in the NAT table entry is
+          the address the lookup produced in Chapter 4 — the answer from the
+          Board&rsquo;s own DNS server, kept in the lookup result and copied from
+          there. No slip anywhere along that chain.
         </p>
       ),
     },
@@ -161,9 +163,9 @@ export function Room443WalkthroughDraft({
       },
       body: (
         <p>
-          Doubt two, cleared. The line itself is the proof of passage: the book is only
-          written when a crate is rewritten and sent on. The departure side of the
-          journey — address, rewriting, the record — is all in order.
+          Doubt two, cleared. The entry itself is the proof of passage: the NAT table
+          is only written when a packet is rewritten and sent on. The departure side
+          of the journey — address, rewriting, the record — is all in order.
         </p>
       ),
     },
@@ -172,16 +174,16 @@ export function Room443WalkthroughDraft({
       section: "3. The Numbers He Never Read",
       title: "What's This Number?",
       story: {
-        text: "Pip stares at the line.\nSomething in it, he has never seen before.\nPip: \"What's this number? 51234 — next to my .10. I don't know this number.\"\nGatekeeper: \"Your phone's room [source port].\"\nGatekeeper: \"When your phone sent the crates, it chose that room itself — for the answer to come back to, on your phone.\"\nPip: \"My phone chose it?\"\nGatekeeper: \"A room alone doesn't say which phone. Together with your .10, it names the end of this conversation, inside the house.\"\nGatekeeper: \"Chosen for this conversation. Given up when it ends.\"",
+        text: "Pip stares at the line.\nSomething in it, he has never seen before.\nPip: \"What's this number? 51234 — next to my .10. I don't know this number.\"\nGatekeeper: \"Your phone's room [source port].\"\nGatekeeper: \"When your phone sent the crates, it chose that room itself — for the answer [response] to come back to, on your phone.\"\nPip: \"My phone chose it?\"\nGatekeeper: \"It did. A room alone doesn't say which phone. Together with your .10, it names the end of this conversation, inside the house.\"\nGatekeeper: \"Chosen for this conversation. Given up when it ends.\"",
         illustration: <SceneAddressCheck />,
       },
       body: (
         <div className="space-y-3">
           <p>
             The number is 51234 — Pip&rsquo;s own port for that night&rsquo;s sending: the
-            source port. A reply addressed to the house&rsquo;s number alone could be for
-            anyone in the house; the answer&rsquo;s last step, inside the phone, is this
-            room — the conversation it belongs to.
+            source port. A reply addressed to the house&rsquo;s IP address alone could
+            be for anyone in the house; the response&rsquo;s last step, inside the
+            phone, is this port — the conversation it belongs to.
           </p>
           <p>
             His phone chose it by itself, just for this conversation, and it is given up
@@ -189,7 +191,7 @@ export function Room443WalkthroughDraft({
             briefly — is called an ephemeral port. Note whose port it is: the
             phone&rsquo;s own. The phone knows nothing of the router&rsquo;s port,
             assigned at the NAT rewrite — that is a different number, and it is in this
-            same line. Step 8 reads it.
+            same entry. Step 8 reads it.
           </p>
         </div>
       ),
@@ -198,18 +200,19 @@ export function Room443WalkthroughDraft({
       section: "3. The Numbers He Never Read",
       title: "Room 443",
       story: {
-        text: "Pip: \"Then the other side has a room too?\"\nGatekeeper: \"Read the line.\"\nPip: \"...443.\"\nGatekeeper: \"The Board's room [destination port]. The web's room.\"\nGatekeeper: \"That is where the Board's keeper waits, for every visitor.\"\nGatekeeper: \"It was written last time too, Pip. On every crate.\"\nPip: \"I just never read it.\"",
+        text: "Pip: \"Then the other side has a room too?\"\nGatekeeper: \"Read the line.\"\nPip: \"...443.\"\nGatekeeper: \"The Board's room [destination port]. The web's room.\"\nGatekeeper: \"That is where the Board's keeper [server program] waits, for every visitor.\"\nGatekeeper: \"It was written last time too, Pip. On every crate.\"\nPip: \"I just never read it.\"",
         illustration: <SceneRecordBook />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            An address has two parts: the building, and the room. 203.0.113.50 is the
-            building; 443 is the room where the Board&rsquo;s service waits. Web services
-            wait at 443 — the same room, at every building on the web.
+            An address has two parts: the IP address, and the port. 203.0.113.50 is
+            the server; 443 is the port where the Board&rsquo;s service waits. Web
+            services wait at port 443 — the same port, at every server on the web.
           </p>
           <p>
-            Nothing was missing last time. The room numbers were written on every crate,
+            Nothing was missing last time. The port numbers were written on every
+            packet,
             by Pip&rsquo;s phone, as they always are. The only difference tonight is that
             Pip has read them.
           </p>
@@ -221,29 +224,30 @@ export function Room443WalkthroughDraft({
       section: "4. Four Numbers",
       title: "Four Numbers, One Name",
       story: {
-        text: "The Gatekeeper reads the line one last time, slowly.\nGatekeeper: \"Your side: 192.168.1.10, room 51234 — your phone's address [local address], your phone's room.\"\nGatekeeper: \"My side: 198.51.100.23 [global IP address], room 60001 — the room I chose, at this desk.\"\nGatekeeper: \"Their side: 203.0.113.50, room 443.\"\nGatekeeper: \"An answer comes back to my room. This line says whose it is.\"\nPip: \"Now this conversation has a name.\"",
+        text: "The Gatekeeper reads the line one last time, slowly.\nGatekeeper: \"Your side: 192.168.1.10, room 51234 — your phone's address [local address], your phone's room.\"\nGatekeeper: \"My side: 198.51.100.23 [global IP address], room [port] 60001 — the room I chose, at this desk.\"\nHe moves his paw to the last part of the line.\nGatekeeper: \"Their side: 203.0.113.50, room 443.\"\nGatekeeper: \"An answer comes back to my room. This line says whose it is.\"\nPip: \"Now this conversation has a name [4-tuple].\"",
         illustration: <SceneLogbook />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            Look at the outside half of the line, together with the destination: the
+            Look at the outside half of the NAT table entry, together with the
+            destination: the
             house&rsquo;s global IP address, port 60001, 203.0.113.50, port 443. Those
             four values — the 4-tuple — pick out exactly one conversation from all the
             traffic in the world. They are the name the outside world knows this
             conversation by.
           </p>
           <p>
-            And the line ties those four to the inside pair — the phone&rsquo;s IP address
+            And the entry ties those four to the inside pair — the phone&rsquo;s IP address
             and source port. A reply arrives carrying the same four values in reverse;
-            the line it matches is the conversation it belongs to, and the inside pair is
+            the entry it matches is the conversation it belongs to, and the inside pair is
             where the router sends it on to.
           </p>
         </div>
       ),
       visual: (
         <div className="rounded-md border border-storybook-ink/10 bg-white/50 p-3 text-sm">
-          <p className="font-semibold mb-2">One line of the NAT table — one conversation</p>
+          <p className="font-semibold mb-2">One entry of the NAT table — one conversation</p>
           <div className="grid grid-cols-3 gap-2">
             <div className="rounded bg-white/70 p-2">
               <p className="text-xs uppercase tracking-wide text-storybook-ink/60">Your side — the phone</p>
@@ -251,7 +255,7 @@ export function Room443WalkthroughDraft({
               <p>Source port: 51234 — the phone&rsquo;s own</p>
             </div>
             <div className="rounded bg-white/70 p-2">
-              <p className="text-xs uppercase tracking-wide text-storybook-ink/60">The gate&rsquo;s side — the router</p>
+              <p className="text-xs uppercase tracking-wide text-storybook-ink/60">The router&rsquo;s side</p>
               <p>Global IP address: 198.51.100.23</p>
               <p>Port: 60001 — chosen by the router</p>
             </div>
@@ -268,25 +272,25 @@ export function Room443WalkthroughDraft({
       section: "4. Four Numbers",
       title: "Then Why?",
       story: {
-        text: "Pip: \"Then why didn't it arrive?\"\nGatekeeper: \"One thing more, from this desk.\"\nGatekeeper: \"Answers were coming back that night. Partway. Then they stopped.\"\nGatekeeper: \"No refusal ever crossed this desk. A shut room sends one back at once.\"\nPip: \"So the room wasn't shut.\"\nGatekeeper: \"They stopped answering. In the middle.\"\nThe Gatekeeper closes the book.\nGatekeeper: \"Everything here was written right.\"\nGatekeeper: \"What happens past the gate is not in this book.\"\nPip looks down the main line, into the dark.\nSomewhere out there, the answer is — unwritten, in nobody's book.",
+        text: "Pip: \"Then why didn't it arrive?\"\nGatekeeper: \"One thing more, from this desk.\"\nGatekeeper: \"Answers were coming back that night. Partway. Then they stopped.\"\nGatekeeper: \"No refusal [connection refused] ever crossed this desk. A shut room sends one back at once.\"\nPip: \"So the room wasn't shut.\"\nGatekeeper: \"They stopped answering. In the middle.\"\nThe Gatekeeper closes the book.\nGatekeeper: \"Everything here was written right.\"\nGatekeeper: \"What happens past the gate is not in this book.\"\nPip looks down the main line, into the dark.\nSomewhere out there, the answer is — unwritten, in nobody's book.",
         illustration: <SceneGatewayDoor />,
       },
       body: (
         <div className="space-y-3">
           <p>
-            The desk check ends with the departure side fully
+            The check at the router ends with the departure side fully
             cleared — and the cause unfound. That is a result, not a failure: it rules
             out everything the house controls.
           </p>
           <p>
-            The desk knows one thing more. That night&rsquo;s answers came back partway
-            and then stopped, and no refusal ever came. A refusal would have meant a
-            shut room, answering at once. Silence in the middle means the far end
-            stopped answering in the middle of the conversation.
+            The router knows one thing more. That night&rsquo;s responses came back
+            partway and then stopped, and no connection refusal ever came. A refusal
+            would have meant a closed port, answering at once. Silence in the middle
+            means the far end stopped answering in the middle of the conversation.
           </p>
           <p>
-            What remains is past the gate — the stretch no book covers. The only way to
-            check it is to cross it, watching.
+            What remains is past the router — the part of the path the NAT table does
+            not cover. The only way to check it is to cross it, watching.
           </p>
         </div>
       ),
@@ -296,7 +300,7 @@ export function Room443WalkthroughDraft({
       section: "5. This Time",
       title: "He Reads Them Himself",
       story: {
-        text: "The Gatekeeper turns the book to a fresh page — tonight's line, not yet written.\nPip reads this time's labels himself, slowly.\nPip: \"To: 203.0.113.50, room 443.\"\nPip: \"From: 192.168.1.10, room 51234 — my address [local address], my room.\"\nPip: \"And you'll rewrite it. To the house's number — and your room.\"\nGatekeeper: \"60001. As always.\"\nPip: \"This time, I know what's written. All of it.\"",
+        text: "The Gatekeeper turns the book to a fresh page — tonight's line, not yet written.\nPip reads this time's labels himself, slowly.\nPip: \"To: 203.0.113.50, room 443.\"\nPip: \"From: 192.168.1.10, room 51234 — my address [local address], my room.\"\nPip: \"And you'll rewrite it. To the house's number [global IP address] — and your room [port].\"\nGatekeeper: \"60001. As always.\"\nPip: \"This time, I know what's written. All of it.\"",
         illustration: <SceneAddressCheck />,
       },
       body: (
@@ -304,8 +308,8 @@ export function Room443WalkthroughDraft({
           The sending is the same sending. The difference is the sender: Pip now knows
           what is written on his packets — the destination IP address and port, his own
           IP address and source port — and what the router will rewrite them to, and
-          why. The crates are in the Gatekeeper&rsquo;s hands now. Next chapter: through
-          the gate, watching.
+          why. The packets are with the router now. Next chapter: past the router,
+          watching.
         </p>
       ),
     },
@@ -316,13 +320,13 @@ export function Room443WalkthroughDraft({
         <div className="space-y-3">
           <p>What this chapter covered:</p>
           <ul className="list-disc pl-5 space-y-1">
-            <li>An address is an IP address plus a port. The IP address alone does not say who, inside the building, a packet is for.</li>
+            <li>An address is an IP address plus a port. The IP address alone does not say which process, on that server, a packet is for.</li>
             <li>The Board waits at port 443 — the web&rsquo;s port, the same at every server.</li>
             <li>A reply needs a port too: the source port, chosen by the phone itself for that one conversation — an ephemeral port. At the router it is rewritten to the router&rsquo;s own port, and the NAT table pairs the two.</li>
-            <li>The four values the outside world sees — the house&rsquo;s global IP address, the router&rsquo;s port, the Board&rsquo;s IP address, port 443 — are the 4-tuple: they name exactly one conversation. Replies are matched by reading the table line in reverse.</li>
+            <li>The four values the outside world sees — the house&rsquo;s global IP address, the router&rsquo;s port, the Board&rsquo;s IP address, port 443 — are the 4-tuple: they name exactly one conversation. Replies are matched by reading the NAT table entry in reverse.</li>
             <li>The ports were there the first time too. Pip just never read them.</li>
           </ul>
-          <p>Next chapter: through the gate — the first stretch of the outside, watched this time.</p>
+          <p>Next chapter: past the router — the first part of the outside path, watched this time.</p>
         </div>
       ),
       visual: <LanMap devices={houseDevices} conflictIds={new Set()} packet={null} />,

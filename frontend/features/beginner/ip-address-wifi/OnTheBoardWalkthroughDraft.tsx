@@ -62,7 +62,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "Welcome",
       title: "What you learn from this chapter",
       story: {
-        text: "The line ends at the building's lights.\nPip: \"One stretch left.\"\nThe crates roll on — and Pip with them.",
+        text: "The line ends at the building's lights.\nPip: \"One stretch left.\"\nThe crates [packets] roll on — and Pip with them.",
         illustration: <SceneOceanCrossing />,
       },
       body: (
@@ -108,7 +108,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "1. The Building's Own Stretch",
       title: "Inside the Building",
       story: {
-        text: "The line ends at a building bigger than any station Pip has seen.\nInside, the lines run in rows — and at the end of every row, a station.\nPip: \"All these stations... in one building?\"\nKeeper: \"Stations from everywhere. Every board, every company keeps a station here.\"\nPip: \"And the Board?\"\nKeeper: \"One of them. Down that row.\"",
+        text: "The line ends at a building [data center] bigger than any station Pip has seen.\nInside, the lines run in rows — and at the end of every row, a station [server].\nPip: \"All these stations... in one building?\"\nKeeper: \"Stations from everywhere. Every board, every company keeps a station here.\"\nPip: \"And the Board?\"\nKeeper: \"One of them. Down that row.\"",
         illustration: <SceneCgnatCity />,
       },
       body: (
@@ -125,7 +125,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "1. The Building's Own Stretch",
       title: "Sorted to the Board",
       story: {
-        text: "The keeper sends the crates down the row, reading each name [MAC address].\nPip: \"You read the name. Not the number.\"\nKeeper: \"Inside the building, names do the sorting.\"\nPip: \"The same as my house.\"\nKeeper: \"The same. Every inside is the same.\"",
+        text: "The keeper sends the crates down the row, reading each name [MAC address].\nPip: \"You read the name. Not the number.\"\nKeeper: \"Inside the building, names do the sorting [switching].\"\nPip: \"The same as my house.\"\nKeeper: \"The same. Every inside is the same.\"",
         illustration: <SceneSwitchDecision />,
       },
       body: (
@@ -144,7 +144,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "2. Room 443",
       title: "The Keeper of Room 443",
       story: {
-        text: "The Board's station has rooms along its wall, each with a number.\nAt room [port] 443, the keeper is waiting.\nKeeper: \"Room 443. I keep the Board.\"\nPip: \"I'm Pip. My crates are for the Board. A photo — a magnificent cheese.\"\nKeeper: \"Then let me have them. One by one, in order.\"",
+        text: "The Board's station has rooms along its wall, each with a number.\nAt room [port] 443, the keeper [server program] is waiting.\nKeeper: \"Room 443. I keep the Board.\"\nPip: \"I'm Pip. My crates are for the Board. A photo — a magnificent cheese.\"\nKeeper: \"Then let me have them. One by one, in order.\"",
         illustration: <SceneStationMap />,
       },
       body: (
@@ -161,7 +161,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "2. Room 443",
       title: "Back Together",
       story: {
-        text: "The keeper lays the crates in a long line, in number order, and builds the photo back.\nKeeper: \"Four thousand, six hundred and forty-nine. All here.\"\nPip: \"All of them?\"\nKeeper: \"All. When even one is missing, the photo cannot be made. The set is set aside.\"\nPip: \"Last time — what happened here?\"\nKeeper: \"Your crates were coming in. I had the first of them in my hands.\"\nKeeper: \"Then this station went dark. Its machine broke.\"\nPip: \"In the middle of my sending?\"\nKeeper: \"In the middle. The rest of your crates came to a dark station.\"\nKeeper: \"Your set never completed. It could not be made.\"",
+        text: "The keeper lays the crates in a long line, in number order, and builds the photo back [reassembly].\nKeeper: \"Four thousand, six hundred and forty-nine. All here.\"\nPip: \"All of them?\"\nKeeper: \"All. When even one is missing, the photo cannot be made. The set is set aside.\"\nPip: \"Last time — what happened here?\"\nKeeper: \"Your crates were coming in. I had the first of them in my hands.\"\nKeeper: \"Then this station went dark. Its machine broke.\"\nPip: \"In the middle of my sending?\"\nKeeper: \"In the middle. The rest of your crates came to a dark station.\"\nKeeper: \"Your set never completed. It could not be made.\"",
         illustration: <SceneReassembling />,
       },
       body: (
@@ -204,7 +204,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "3. The Answer Comes Home",
       title: "The Answer Comes Home",
       story: {
-        text: "The keeper writes a letter of his own, and sends it back down the row.\nKeeper: \"My letter rides back. The same road, the other way.\"\nPip travels home with it, the whole road back.\nAt the gate, the Gatekeeper opens his big book [NAT table], and reads the pairing backwards.\nGatekeeper: \"Room 60001 — that's yours, Pip. Home it goes.\"\nAt Phone Station, it is delivered to his room — 51234.\nPip: \"It came back. All the way back.\"\nThe letter says one word: Posted.",
+        text: "The keeper writes a letter [response] of his own, and sends it back down the row.\nKeeper: \"My letter rides back. The same road, the other way.\"\nPip travels home with it, the whole road back.\nAt the gate, the Gatekeeper opens his big book [NAT table], and reads the pairing backwards.\nGatekeeper: \"Room 60001 — that's yours, Pip. Home it goes.\"\nAt Phone Station, it is delivered to his room — 51234.\nPip: \"It came back. All the way back.\"\nThe letter says one word: Posted.",
         illustration: <SceneCheckpointReply />,
       },
       body: (

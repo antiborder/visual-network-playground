@@ -109,7 +109,7 @@ export function FindingTheBoardWalkthroughDraft({
       section: "1. Only a Name",
       title: "To Send a Photo",
       story: {
-        text: "Pip blinks.\nHe is at the Junction, on the platform.\nNo crates [packets]. Nothing in his paws.\nThe Operator [resolver] is waiting by his desk.\nOperator: \"Ready to send that photo of yours?\"\nPip: \"I need the Board's number first.\"\nOperator: \"And what number do you have?\"\nPip: \"I don't have a number. I only have the name.\"\nPip: \"Cheeselovers.com.\"\nOperator: \"Then we ask.\"",
+        text: "Pip blinks.\nHe is at the Junction, on the platform.\nNo crates [packets]. Nothing in his paws.\nThe Operator [resolver] is waiting by his desk.\nOperator: \"Welcome, Pip. What do you need tonight?\"\nPip: \"I want to send my photo to the Board. I need its number first.\"\nOperator: \"And what number do you have?\"\nPip: \"I don't have a number. I only have the name.\"\nPip: \"Cheeselovers.com.\"\nOperator: \"Then we ask.\"",
         illustration: <SceneLanDesk />,
       },
       body: (

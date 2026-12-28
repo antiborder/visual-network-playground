@@ -222,7 +222,7 @@ export function SortedByNameWalkthroughDraft({
       section: "3. Checked",
       title: "Not in the House",
       story: {
-        text: "Pip: \"So inside the house, a crate can't get lost?\"\nOperator: \"Inside the house, no. If I don't know, I can ask every line.\"\nPip: \"...Then my photo didn't vanish inside the house.\"\n(The crates roll across the station, to the Gatekeeper's desk.)\nPip: \"This stretch is checked. The desk next.\"",
+        text: "Pip: \"So inside the house, a crate can't get lost?\"\nOperator: \"Inside the house, no. If I don't know, I send it down every line.\"\nOperator: \"Only the station it's for takes it.\"\nPip: \"...Then my photo didn't vanish inside the house.\"\n(The crates roll across the station, to the Gatekeeper's desk.)\nPip: \"This stretch is checked. The desk next.\"",
         illustration: <SceneLanDesk />,
       },
       body: (

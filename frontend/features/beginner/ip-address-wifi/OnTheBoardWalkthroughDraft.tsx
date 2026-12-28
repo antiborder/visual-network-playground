@@ -108,7 +108,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "1. The Building's Own Stretch",
       title: "Inside the Building",
       story: {
-        text: "The line ends at a building [data center] bigger than any station Pip has seen.\nInside, the lines run in rows — and at the end of every row, a station [server].\nPip: \"All these stations... in one building?\"\nKeeper: \"Stations from everywhere. Every board, every company keeps a station here.\"\nPip: \"And the Board?\"\nKeeper: \"One of them. Down that row.\"",
+        text: "The line ends at a building [data center] bigger than any station Pip has seen.\nInside, the lines run in rows — and at the end of every row, a station [server].\nAt the entrance, the building's sorter [switch] is waiting.\nPip: \"All these stations... in one building?\"\nSorter: \"Stations from everywhere. Every board, every company keeps a station here.\"\nPip: \"And the Board?\"\nSorter: \"One of them. Down that row.\"",
         illustration: <SceneCgnatCity />,
       },
       body: (
@@ -125,7 +125,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "1. The Building's Own Stretch",
       title: "Sorted to the Board",
       story: {
-        text: "The keeper sends the crates down the row, reading each name [MAC address].\nPip: \"You read the name. Not the number [IP address].\"\nKeeper: \"Inside the building, names do the sorting [switching].\"\nPip: \"The same as my house.\"\nKeeper: \"The same. Every inside is the same.\"",
+        text: "The sorter sends the crates down the row, reading each name [MAC address].\nPip: \"You read the name. Not the number [IP address].\"\nSorter: \"Inside the building, names do the sorting [switching].\"\nPip: \"The same as my house.\"\nSorter: \"The same. Every inside is the same.\"",
         illustration: <SceneSwitchDecision />,
       },
       body: (

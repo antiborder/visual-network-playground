@@ -97,7 +97,7 @@ export function DidItWorkWalkthroughDraft({
       section: "1. Morning",
       title: "Morning",
       story: {
-        text: "Pip wakes in his own bed.\nThe keeper's words are still with him. Check — with your own eyes.\nHe takes his phone, and taps the Board.\nPip: \"With my own eyes, then.\"\nThat tap, in the dream world, looks like this.",
+        text: "Pip wakes in his own bed.\nThe keeper's words are still with him. Check — with your own eyes.\nPip: \"With my own eyes, then.\"\nHe takes his phone, and taps the Board.\nThat tap, in the dream world, looks like this.",
         illustration: <ScenePipsHouse />,
       },
       body: (
@@ -114,7 +114,7 @@ export function DidItWorkWalkthroughDraft({
       section: "2. The Translation",
       title: "One Small Crate",
       story: {
-        text: "At Phone Station [smartphone], one small crate [packet] rolls out.\nNo photo inside. Only an asking [HTTP request]: please show me the Board.\nOn the asking, one word is written: GET.\nLast night the asking came with the photo, crate by crate: please put this up. That was POST.\nPip rides with the crate, down the same road he now knows.",
+        text: "At Phone Station [smartphone], one small crate [packet] rolls out.\nNo photo inside. Only an asking [HTTP request]: please show me the Board.\nOn the asking, one word is written: GET.\nLast night the asking came with the photo: please put this up. That was POST.\nPip rides with the crate.",
         illustration: <SceneOceanCrossing />,
       },
       body: (
@@ -137,7 +137,7 @@ export function DidItWorkWalkthroughDraft({
       section: "2. The Translation",
       title: "The Keeper Reads It",
       story: {
-        text: "The crate rolls into the building [data center]. The sorter [switch] sends it to room [port] 443.\nThe keeper [server program] takes the crate, and reads it.\nKeeper: \"Welcome to room 443.\"\nPip: \"It's me. Pip. From last night.\"\nKeeper: \"Welcome, Pip. One moment.\"\nPip: \"You don't remember me?\"\nKeeper: \"I don't. I keep the Board, not the visitors.\"\nKeeper: \"Every asking, I read from the start.\"",
+        text: "The crate rolls into the building [data center]. The sorter [switch] sends it to the Board's station [server]. Inside, it goes to room [port] 443.\nThe keeper [server program] takes the crate, and reads it.\nKeeper: \"Welcome to room 443.\"\nPip: \"It's me. Pip. From last night.\"\nKeeper: \"Welcome, Pip. One moment.\"\nPip: \"You don't remember me?\"\nKeeper: \"I don't. I keep the Board, not the visitors.\"\nKeeper: \"Every asking, I read from the start.\"",
         illustration: <SceneStationMap />,
       },
       body: (
@@ -159,7 +159,7 @@ export function DidItWorkWalkthroughDraft({
       section: "2. The Translation",
       title: "200 OK",
       story: {
-        text: "The keeper writes a letter [HTTP response]. At its head: 200 OK.\nWith the letter, the Board's page comes back, crate by crate.\nAt Phone Station, the crates are laid in number order [sequence numbers], and built back [reassembly] into a page.",
+        text: "The keeper writes a letter [HTTP response]. At its head: 200 OK.\nWith the letter, the Board's page comes back, crate by crate.\nAt Phone Station, the crates are laid out by their numbers [sequence numbers], and built back [reassembly] into a page.",
         illustration: <SceneReassembling />,
       },
       body: (
@@ -183,7 +183,7 @@ export function DidItWorkWalkthroughDraft({
       section: "3. Morning Again",
       title: "With His Own Eyes",
       story: {
-        text: "Back in his room, the page is on his screen.\nHis cheese is on the Board.\nPip: \"Dad! It's there!\"\nDad comes in, and leans over his shoulder.\nDad: \"It really is there.\"\nPip: \"I checked. With my own eyes.\"",
+        text: "In his room, the page is on his screen.\nHis cheese is on the Board.\nPip: \"Dad! It's there!\"\nDad comes in, and leans over his shoulder.\nDad: \"It really is there.\"\nPip: \"I checked. With my own eyes.\"",
         illustration: <SceneBoardPosted />,
       },
       body: (

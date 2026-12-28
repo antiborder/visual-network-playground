@@ -195,7 +195,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "2. Room 443",
       title: "The Letter That Never Came",
       story: {
-        text: "Pip: \"And the letter [HTTP response]? That night, no letter came home.\"\nKeeper: \"I write letters only when I'm awake.\"\nKeeper: \"When it's here, the letter says so. When it isn't, the letter says that instead.\"\nPip: \"Says how?\"\nKeeper: \"With a number at its head. 200, when it's here. 404, when it isn't.\"\nPip: \"And if you're dark?\"\nKeeper: \"If the building's front desk [gateway] can't reach me, it writes for me.\"\nPip: \"What does it write?\"\nKeeper: \"502, when what comes back from me makes no sense.\"\nKeeper: \"504, when nothing comes back at all.\"\nKeeper: \"That night, there was no desk. So no letter at all.\"",
+        text: "Pip: \"And the letter [HTTP response]? That night, no letter came home.\"\nKeeper: \"I write letters only when I'm awake.\"\nKeeper: \"When it's here, the letter says so. When it isn't, the letter says that instead.\"\nPip: \"Says how?\"\nKeeper: \"With a number at its head. 200, when it's here. 404, when it isn't.\"",
         illustration: <SceneCheckpointReply />,
       },
       body: (
@@ -204,12 +204,24 @@ export function OnTheBoardWalkthroughDraft({
           carries a status code. 200 OK means the request succeeded. 404 Not
           Found means the server is awake and answering, but the thing asked for
           is not there. The first digit is the kind: 2xx success, 3xx moved,
-          4xx the asking was wrong, 5xx the far side failed. When a gateway in
-          front of the server cannot get a proper answer from it, the gateway
-          answers instead: 502 Bad Gateway, or 504 Gateway Timeout when no
-          answer comes at all. That night there was no gateway, and the server
-          itself was down — so there was no response of any kind. No letter is
-          the darkest answer there is.
+          4xx the asking was wrong, 5xx the far side failed.
+        </p>
+      ),
+    },
+    {
+      section: "2. Room 443",
+      title: "If You're Dark",
+      story: {
+        text: "Pip: \"And if you're dark?\"\nKeeper: \"If the building's front desk [gateway] can't reach me, it writes for me.\"\nPip: \"What does it write?\"\nKeeper: \"502, when what comes back from me makes no sense.\"\nKeeper: \"504, when nothing comes back at all.\"\nKeeper: \"That night, there was no desk. So no letter at all.\"",
+        illustration: <SceneStationMap />,
+      },
+      body: (
+        <p>
+          When a gateway in front of the server cannot get a proper answer from
+          it, the gateway answers instead: 502 Bad Gateway, or 504 Gateway
+          Timeout when no answer comes at all. That night there was no gateway,
+          and the server itself was down — so there was no response of any
+          kind. No letter is the darkest answer there is.
         </p>
       ),
     },

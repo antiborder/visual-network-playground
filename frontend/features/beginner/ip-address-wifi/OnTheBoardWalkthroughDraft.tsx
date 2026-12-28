@@ -212,7 +212,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "2. Room 443",
       title: "If You're Dark",
       story: {
-        text: "Pip: \"And if you're dark?\"\nKeeper: \"If the building's front desk [gateway] can't reach me, it writes for me.\"\nPip: \"What does it write?\"\nKeeper: \"502, when what comes back from me makes no sense.\"\nKeeper: \"504, when nothing comes back at all.\"\nKeeper: \"That night, there was no desk. So no letter at all.\"",
+        text: "Pip: \"And if you're dark?\"\nKeeper: \"If the building's front desk [gateway] can't reach me, it writes for me.\"\nPip: \"What does it write?\"\nKeeper: \"502, when what comes back from me makes no sense.\"\nKeeper: \"504, when nothing comes back at all.\"\nPip: \"So that night...?\"\nKeeper: \"That night, there was no desk. So no letter at all.\"",
         illustration: <SceneStationMap />,
       },
       body: (
@@ -229,7 +229,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "2. Room 443",
       title: "On the Board",
       story: {
-        text: "The keeper carries the photo to the Board, and puts it up.\nPip: \"It's up. It's really up.\"\nKeeper: \"This time, you watched it happen.\"\nKeeper: \"The dark was here, Pip. Not on the road. Here.\"\nKeeper: \"That is why you check. Always — with your own eyes.\"",
+        text: "The keeper carries the photo to the Board, and puts it up.\nPip: \"It's up. It's really up.\"\nKeeper: \"This time, you watched it happen.\"\nKeeper: \"The dark was here, Pip. Not on the road. Here.\"\nPip: \"Here.\"\nKeeper: \"That is why you check. Always — with your own eyes.\"",
         illustration: <SceneBoardPosted />,
       },
       body: (

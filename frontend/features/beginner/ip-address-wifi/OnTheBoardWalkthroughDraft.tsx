@@ -195,7 +195,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "2. Room 443",
       title: "The Letter That Never Came",
       story: {
-        text: "Pip: \"And the letter? That night, no letter came home.\"\nKeeper: \"I write letters only when I'm awake.\"\nKeeper: \"200, when it's here. 404, when it isn't.\"\nPip: \"And if you're dark?\"\nKeeper: \"If the building's front desk [gateway] can't reach me, it writes for me. 502. 504.\"\nKeeper: \"That night, there was no desk. So no letter at all.\"",
+        text: "Pip: \"And the letter [HTTP response]? That night, no letter came home.\"\nKeeper: \"I write letters only when I'm awake.\"\nKeeper: \"200, when it's here. 404, when it isn't.\"\nPip: \"And if you're dark?\"\nKeeper: \"If the building's front desk [gateway] can't reach me, it writes for me. 502. 504.\"\nKeeper: \"That night, there was no desk. So no letter at all.\"",
         illustration: <SceneCheckpointReply />,
       },
       body: (
@@ -234,7 +234,7 @@ export function OnTheBoardWalkthroughDraft({
       section: "3. The Answer Comes Home",
       title: "The Answer Comes Home",
       story: {
-        text: "The keeper writes a letter [response] of his own, and sends it back down the row.\nKeeper: \"My letter rides back. The same road, the other way.\"\nPip travels home with it, the whole road back.\nAt the gate, the Gatekeeper opens his big book [NAT table], and reads the pairing [mapping] backwards.\nGatekeeper: \"Room 60001 — that's yours, Pip. Home it goes.\"\nAt Phone Station, it is delivered to his room — 51234.\nPip: \"It came back. All the way back.\"\nThe letter says one word: Posted.",
+        text: "The keeper writes a letter [HTTP response] of his own, and sends it back down the row.\nKeeper: \"My letter rides back. The same road, the other way.\"\nPip travels home with it, the whole road back.\nAt the gate, the Gatekeeper opens his big book [NAT table], and reads the pairing [mapping] backwards.\nGatekeeper: \"Room 60001 — that's yours, Pip. Home it goes.\"\nAt Phone Station, it is delivered to his room — 51234.\nPip: \"It came back. All the way back.\"\nThe letter says one word: Posted.",
         illustration: <SceneCheckpointReply />,
       },
       body: (

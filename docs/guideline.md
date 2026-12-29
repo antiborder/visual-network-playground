@@ -85,6 +85,10 @@ Where a Step has a picture-book "story" half above the technical explanation:
   dialogue connecting it to what came before, same as every earlier beat in the exchange.
 - Format dialogue as `Speaker: "quote"`, one line per utterance, separated by a line break — never
   chain multiple speakers' lines into one flowing sentence with embedded quotation marks.
+- Do not carry a scene on narration alone. Use dialogue exchange wherever the scene
+  allows; a story Step with no dialogue at all is a defect (Atsushi, 2026-12-29).
+- Never give one speaker three lines in a row. Break a longer explanation with the other
+  character's acknowledgment or question in between (Atsushi, 2026-12-29).
 - The same ~50-word block cap and ~20-word single-sentence cap that apply to prose (see
   "Per-step content" above) apply to dialogue too — split a longer exchange across multiple
   lines/turns, or trim it, rather than letting one quoted line — or one sentence inside it — run
@@ -101,6 +105,22 @@ Where a Step has a picture-book "story" half above the technical explanation:
 - **Make it visually clear whether something is a vector, a matrix, or a single component of a
   vector** — through notation, labeling, or how it's described — so a reader can always tell
   which one they're looking at.
+- **In the story chapters (Pip's Network Story), the [] annotation belongs to the story text
+  only** (the picture-book half, above): annotate a story counterpart with its technical term in
+  square brackets at the points where the reader needs the mapping — e.g. `room [port]`,
+  `number [IP address]`, `the big book [NAT table]`, and contextually `[local address]` /
+  `[global IP address]` / `[source port]` / `[destination port]`. Use `[]` uniformly for this
+  (never parentheses or other marks), for objects like the notebook as well as for terms.
+  Annotate where it aids the reader — at a term's first or key appearances — rather than on
+  every repetition. **Every story word that carries a mechanism gets its term, without
+  waiting to be asked** (crates [packets], building [data center], station [server],
+  sorting [switching], keeper [server program], letter [response], …); when writing or
+  revising a chapter, audit the whole chapter's story text for unannotated mechanism words
+  before reporting it done. Scenery metaphors (line, road, house) need none.
+  **The explanation text (the lower half) takes no brackets: it uses the
+  technically correct terms from the start** (IP address, source port, NAT table, …), never the
+  story counterparts. (Rule set 2026-11-28; strengthened 2026-12-28 at Atsushi's instruction
+  「言われなくても技術用語を括弧[]で書いてほしい」.)
 
 ## Interactivity
 

@@ -159,16 +159,14 @@ export function DidItWorkWalkthroughDraft({
       section: "2. The Translation",
       title: "200 OK",
       story: {
-        text: "The keeper writes a letter [HTTP response]. At its head: 200 OK.\nKeeper: \"200 OK. Here is the Board.\"\nPip: \"Thank you.\"\nWith the letter, the Board's page comes back, crate by crate.\nAt Phone Station, the crates are laid out by their numbers [sequence numbers], and built back [reassembly] into a page.",
+        text: "The keeper writes a letter [HTTP response]. At its head: 200 OK.\nKeeper: \"200 OK. Here is the Board.\"\nPip: \"Thank you.\"\nWith the letter, the Board's page starts back, crate by crate.",
         illustration: <SceneReassembling />,
       },
       body: (
         <div className="space-y-3">
           <p>
             The response&rsquo;s first line carries the status code: 200 OK, the
-            request succeeded. The page itself follows as packets, reassembled
-            at the phone in number order — the same reassembly as Chapter 2 and
-            Chapter 10, now at Pip&rsquo;s end.
+            request succeeded. The page itself follows as packets.
           </p>
           <p>
             The other kinds of letters — 404, 502, 504 — Pip already heard
@@ -176,6 +174,20 @@ export function DidItWorkWalkthroughDraft({
             the best thing a letter can say.
           </p>
         </div>
+      ),
+    },
+    {
+      section: "2. The Translation",
+      title: "Back at Phone Station",
+      story: {
+        text: "Pip rides home with the crates.\nAt Phone Station, the crates are laid out by their numbers [sequence numbers].\nPip: \"All of them?\"\nClerk: \"All of them.\"\nThey are built back [reassembly] into a page.",
+        illustration: <SceneReassembling />,
+      },
+      body: (
+        <p>
+          The page is reassembled at the phone in number order — the same
+          reassembly as Chapter 2 and Chapter 10, now at Pip&rsquo;s end.
+        </p>
       ),
     },
     // --------------------------- 3. Morning Again --------------------
